@@ -31,12 +31,41 @@ import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lu
 </RecommendationCard>
 
 <RecommendationCard level="recommended" title="Panel inmunofenotípico mínimo">
-  <ul>
-    <li>CD19, CD20 (débil), CD5, CD23, CD200 (intenso)</li>
-    <li>CD79b (débil o negativo), FMC7 (negativo o débil)</li>
-    <li>Cadenas ligeras kappa y lambda (restricción clonal)</li>
-    <li>CD38 (valor pronóstico adicional)</li>
-  </ul>
+  <div className="grid grid-cols-2 gap-2 mt-2">
+    <div className="flex items-center gap-2 p-2 bg-green-50 dark:bg-green-900/20 rounded-lg">
+      <span className="text-green-600 dark:text-green-400 text-xs font-bold">+</span>
+      <span className="text-[11px]">CD19</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-green-50 dark:bg-green-900/20 rounded-lg">
+      <span className="text-amber-600 dark:text-amber-400 text-xs font-bold">débil+</span>
+      <span className="text-[11px]">CD20</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-green-50 dark:bg-green-900/20 rounded-lg">
+      <span className="text-green-600 dark:text-green-400 text-xs font-bold">+</span>
+      <span className="text-[11px]">CD5</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-green-50 dark:bg-green-900/20 rounded-lg">
+      <span className="text-green-600 dark:text-green-400 text-xs font-bold">+</span>
+      <span className="text-[11px]">CD23</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-green-50 dark:bg-green-900/20 rounded-lg">
+      <span className="text-green-600 dark:text-green-400 text-xs font-bold">intenso+</span>
+      <span className="text-[11px]">CD200</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-red-50 dark:bg-red-900/20 rounded-lg">
+      <span className="text-red-600 dark:text-red-400 text-xs font-bold">débil–</span>
+      <span className="text-[11px]">CD79b</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-red-50 dark:bg-red-900/20 rounded-lg">
+      <span className="text-red-600 dark:text-red-400 text-xs font-bold">–</span>
+      <span className="text-[11px]">FMC7</span>
+    </div>
+    <div className="flex items-center gap-2 p-2 bg-blue-50 dark:bg-blue-900/20 rounded-lg">
+      <span className="text-blue-600 dark:text-blue-400 text-xs font-bold">restr.</span>
+      <span className="text-[11px]">κ / λ</span>
+    </div>
+  </div>
+  <p className="text-[10px] text-gray-500 dark:text-gray-400 mt-2">CD38 — valor pronóstico adicional</p>
 </RecommendationCard>
 
 </CollapsibleSection>
@@ -56,21 +85,21 @@ import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lu
       </tr>
     </thead>
     <tbody>
-      <tr className="border-t border-gray-100 dark:border-gray-800">
-        <td className="px-3 py-2 font-bold text-abhh-burgundy">LLC</td>
-        <td className="px-3 py-2 text-center">+</td>
-        <td className="px-3 py-2 text-center">+</td>
-        <td className="px-3 py-2 text-center">intenso</td>
-        <td className="px-3 py-2 text-center">–</td>
-        <td className="px-3 py-2 text-center">débil</td>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-green-50/60 dark:bg-green-900/10">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy flex items-center gap-1.5"><RiskBadge level="low" label="LLC" /></td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">+</td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">+</td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">intenso</td>
+        <td className="px-3 py-2 text-center text-red-600 dark:text-red-400">–</td>
+        <td className="px-3 py-2 text-center text-amber-600 dark:text-amber-400">débil</td>
       </tr>
-      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
-        <td className="px-3 py-2 font-semibold">LCM</td>
-        <td className="px-3 py-2 text-center">+</td>
-        <td className="px-3 py-2 text-center">–</td>
-        <td className="px-3 py-2 text-center">–</td>
-        <td className="px-3 py-2 text-center">+</td>
-        <td className="px-3 py-2 text-center">intenso</td>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-amber-50/60 dark:bg-amber-900/10">
+        <td className="px-3 py-2 font-semibold flex items-center gap-1.5"><RiskBadge level="intermediate" label="LCM" /></td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">+</td>
+        <td className="px-3 py-2 text-center text-red-600 dark:text-red-400">–</td>
+        <td className="px-3 py-2 text-center text-red-600 dark:text-red-400">–</td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">+</td>
+        <td className="px-3 py-2 text-center font-semibold text-green-700 dark:text-green-400">intenso</td>
       </tr>
       <tr className="border-t border-gray-100 dark:border-gray-800">
         <td className="px-3 py-2 font-semibold">LLC/PL</td>

@@ -21,7 +21,7 @@
   "quickAccess": {
     "flowchart": "Decisão Terapêutica",
     "cllIpi": "CLL-IPI",
-    "venetoclax": "Venetoclax Ramp-up"
+    "venetoclax": "Posologia"
   },
   "wizard": {
     "title": "Decisão Terapêutica",
@@ -64,8 +64,8 @@
   },
   "home": {
     "chaptersLabel": "Capítulos",
-    "quickRefCard": "Ref. Rápida — TLS, doses, interações",
-    "quickRefSub": "Situações urgentes e manejo de emergência"
+    "quickRefCard": "Emergências & Manejo",
+    "quickRefSub": "TLS · Eventos adversos · Interações · Pré-cirurgia"
   },
   "quickRef": {
     "title": "Referência Rápida",

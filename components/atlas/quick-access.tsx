@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
-import { GitBranch, Activity, Pill } from "lucide-react";
+import { GitBranch, Activity, BookOpen } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export function QuickAccess() {
@@ -27,7 +27,7 @@ export function QuickAccess() {
     {
       label: t("venetoclax"),
       href: `/${locale}/doses`,
-      icon: Pill,
+      icon: BookOpen,
       color: "text-purple-600 dark:text-purple-400",
       bgColor: "bg-purple-100 dark:bg-purple-900/30",
     },
