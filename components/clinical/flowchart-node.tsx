@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { useTranslations } from "next-intl";
 import type { FlowNode } from "@/lib/flowchart-data";
 import { HelpCircle, ArrowRight, Target, Eye, ChevronDown } from "lucide-react";
 
@@ -64,14 +65,8 @@ const labelStyles: Record<FlowNode["type"], string> = {
   observation: "text-gray-600 dark:text-gray-400 font-medium italic",
 };
 
-const typeLabel: Record<FlowNode["type"], string> = {
-  decision: "DECISAO",
-  action: "CONDUTA",
-  result: "TRATAMENTO",
-  observation: "OBSERVACAO",
-};
-
 export function FlowchartNode({ node, depth = 0 }: FlowchartNodeProps) {
+  const t = useTranslations("calculator.flowchart");
   const [expanded, setExpanded] = useState(false);
   const [detailHeight, setDetailHeight] = useState(0);
   const detailRef = useRef<HTMLDivElement>(null);
@@ -108,7 +103,7 @@ export function FlowchartNode({ node, depth = 0 }: FlowchartNodeProps) {
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-1.5 mb-1">
               <span className={`inline-flex items-center px-1.5 py-0.5 rounded-md text-[7px] font-bold uppercase tracking-[0.12em] ${styles.pillBg} ${styles.pillText}`}>
-                {typeLabel[node.type]}
+                {t(node.type)}
               </span>
               {hasDetail && (
                 <ChevronDown

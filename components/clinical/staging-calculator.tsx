@@ -87,12 +87,12 @@ function Toggle({
 function ResultCard({
   stageLabel: stage,
   risk,
-  medianSurvival,
+  medianSurvivalYears,
   t,
 }: {
   stageLabel: string;
   risk: string;
-  medianSurvival: string;
+  medianSurvivalYears: number;
   t: ReturnType<typeof useTranslations>;
 }) {
   const colors = RISK_COLORS[risk] ?? RISK_COLORS.low;
@@ -123,7 +123,7 @@ function ResultCard({
             </span>
           </div>
           <p className={["text-xs font-semibold leading-snug", colors.text].join(" ")}>
-            {t("medianSurvival")}: <span className="font-extrabold">{medianSurvival}</span>
+            {t("medianSurvival")}: <span className="font-extrabold">{medianSurvivalYears} {t("years")}</span>
           </p>
         </div>
       </div>
@@ -215,7 +215,7 @@ export function StagingCalculator() {
             <ResultCard
               stageLabel={binetResult.stage}
               risk={binetResult.risk}
-              medianSurvival={binetResult.medianSurvival}
+              medianSurvivalYears={binetResult.medianSurvivalYears}
               t={t}
             />
           </div>
@@ -258,7 +258,7 @@ export function StagingCalculator() {
             <ResultCard
               stageLabel={`${t("tabRai")} ${raiResult.stage}`}
               risk={raiResult.risk}
-              medianSurvival={raiResult.medianSurvival}
+              medianSurvivalYears={raiResult.medianSurvivalYears}
               t={t}
             />
           </div>

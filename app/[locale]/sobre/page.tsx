@@ -110,7 +110,11 @@ export default async function SobrePage({
           "Considerar disponibilidade local de medicamentos e exames",
         ],
     authors: isEn ? "Authors" : isEs ? "Autores" : "Autores",
-    onBehalf: "On behalf of the Brazilian Group of Chronic Lymphocytic Leukemia",
+    onBehalf: isEn
+      ? "On behalf of the Brazilian Group of Chronic Lymphocytic Leukemia"
+      : isEs
+      ? "En nombre del Grupo Brasileño de Leucemia Linfocítica Crónica"
+      : "Em nome do Grupo Brasileiro de Leucemia Linfocítica Crônica",
     contact: isEn ? "Contact" : isEs ? "Contacto" : "Contato",
     correspondingAuthor: isEn ? "Corresponding author" : isEs ? "Autor correspondiente" : "Autor correspondente",
     credits: isEn ? "Credits" : isEs ? "Créditos" : "Créditos",
@@ -134,7 +138,7 @@ export default async function SobrePage({
         <div className="flex flex-col items-center py-5 gap-2">
           <Logo size={72} />
           <p className="text-base font-extrabold text-gray-900 dark:text-gray-100 tracking-tight mt-1">
-            Consenso LLC — ABHH
+            {isEn ? "CLL Consensus — ABHH" : "Consenso LLC — ABHH"}
           </p>
           <p className="text-[10px] text-gray-500 dark:text-gray-400">
             {labels.version} 1.0.0 · {labels.lastUpdate}

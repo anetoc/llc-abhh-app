@@ -106,7 +106,8 @@
         "low": "Bajo",
         "intermediate": "Intermedio",
         "high": "Alto"
-      }
+      },
+      "years": "años"
     },
     "cllIpi": {
       "title": "Calculadora CLL-IPI",
@@ -125,6 +126,95 @@
       },
       "survival": "Supervivencia 5 años",
       "classification": "Clasificación"
+    },
+    "flowchart": {
+      "decision": "DECISIÓN",
+      "action": "CONDUCTA",
+      "result": "TRATAMIENTO",
+      "observation": "OBSERVACIÓN"
+    },
+    "criteria": {
+      "header": "Criterio",
+      "iwcll": "iwCLL",
+      "bgcll": "BGCLL",
+      "rationale": "Fundamento",
+      "legend": "Criterio divergente entre las directrices",
+      "legendTap": "Toque para ver el fundamento",
+      "rows": [
+        {
+          "criteria": "Insuficiencia medular",
+          "iwcll": "Hb <10 g/dL o plaquetas <100×10⁹/L",
+          "bgcll": "Anemia o trombocitopenia sintomática",
+          "rationale": "iwCLL usa umbrales cuantitativos absolutos; BGCLL prioriza el impacto clínico independientemente de valores numéricos, dando mayor flexibilidad clínica.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Esplenomegalia",
+          "iwcll": "≥6 cm por debajo del reborde costal, progresiva o sintomática",
+          "bgcll": "Sintomática",
+          "rationale": "BGCLL no exige un tamaño mínimo definido — cualquier esplenomegalia sintomática es suficiente, reflejando la variabilidad clínica.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Linfadenopatía",
+          "iwcll": "≥10 cm, progresiva o sintomática",
+          "bgcll": "Masiva y sintomática",
+          "rationale": "iwCLL define un umbral de 10 cm; BGCLL adopta un criterio cualitativo ('masiva y sintomática'), priorizando el impacto funcional.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Linfocitosis progresiva",
+          "iwcll": "≥50% en 2 meses o tiempo de duplicación <6 meses",
+          "bgcll": "No considerada de forma aislada",
+          "rationale": "La linfocitosis progresiva aislada en el BGCLL no es indicación de tratamiento sin otros criterios clínicos — evita tratamiento innecesario por cinética de laboratorio.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Citopenias autoinmunes",
+          "iwcll": "No respondedora a corticosteroides",
+          "bgcll": "No respondedora a corticosteroides u otras terapias",
+          "rationale": "BGCLL amplía el criterio para incluir el fallo a otras terapias inmunosupresoras además de corticosteroides.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Enfermedad extraganglionar",
+          "iwcll": "Infiltración sintomática o con compromiso funcional",
+          "bgcll": "No considerada de forma aislada",
+          "rationale": "BGCLL no incluye la enfermedad extraganglionar como criterio aislado de tratamiento.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Síntomas constitucionales",
+          "iwcll": "Fiebre >38°C ≥2 semanas, sudoración nocturna, pérdida de peso ≥10% en 6 meses, fatiga intensa (ECOG ≥2)",
+          "bgcll": "Pérdida de peso significativa, fatiga, fiebre, sudoración nocturna",
+          "rationale": "Ambos reconocen los síntomas constitucionales como criterio; iwCLL define umbrales cuantitativos mientras BGCLL usa juicio clínico cualitativo.",
+          "isDifferent": false
+        }
+      ]
+    },
+    "emergency": {
+      "severityHigh": "Alto",
+      "severityMedium": "Medio",
+      "severityLow": "Bajo",
+      "interactionAvoid": "EVITAR",
+      "interactionCaution": "PRECAUCIÓN",
+      "interactionNote": "ATENCIÓN",
+      "drug": "Medicamento",
+      "suspend": "Suspender",
+      "restart": "Reinicio: tras hemostasia adecuada (generalmente 1–3 días postcirugía)",
+      "days": "días",
+      "beforeProcedures": "Antes de procedimientos/cirugías",
+      "notRequired": "Generalmente no es necesario suspender"
+    },
+    "rampUp": {
+      "title": "Escalada de Venetoclax — 5 semanas",
+      "week": "Semana",
+      "tlsLabel": "SLT",
+      "tlsHigh": "Alto",
+      "tlsModerate": "Moderado",
+      "tlsLow": "Bajo",
+      "warningTitle": "Riesgo de Síndrome de Lisis Tumoral (SLT)",
+      "warningText": "Evaluar riesgo de SLT antes de iniciar (leucocitos, creatinina, ácido úrico, LDH, fosfato). Hidratación oral obligatoria 1–2 L/día. Alopurinol profiláctico en las semanas 1–2. Monitorear electrolitos 6–8h tras la 1ª dosis de cada nivel. Considerar hospitalización en riesgo alto (linfocitos ≥25×10⁹/L o ganglio ≥5 cm)."
     }
   }
 }

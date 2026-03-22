@@ -3,17 +3,17 @@ import { getBinetStage, getRaiStage } from "@/lib/staging";
 describe("getBinetStage", () => {
   it("returns A for <3 areas without cytopenia", () => {
     expect(getBinetStage({ lymphoidAreas: 2, hasAnemia: false, hasThrombocytopenia: false }))
-      .toEqual({ stage: "A", risk: "low", medianSurvival: "15 years" });
+      .toEqual({ stage: "A", risk: "low", medianSurvivalYears: 15 });
   });
 
   it("returns B for ≥3 areas without cytopenia", () => {
     expect(getBinetStage({ lymphoidAreas: 3, hasAnemia: false, hasThrombocytopenia: false }))
-      .toEqual({ stage: "B", risk: "intermediate", medianSurvival: "5 years" });
+      .toEqual({ stage: "B", risk: "intermediate", medianSurvivalYears: 5 });
   });
 
   it("returns C for anemia or thrombocytopenia", () => {
     expect(getBinetStage({ lymphoidAreas: 1, hasAnemia: true, hasThrombocytopenia: false }))
-      .toEqual({ stage: "C", risk: "high", medianSurvival: "2 years" });
+      .toEqual({ stage: "C", risk: "high", medianSurvivalYears: 2 });
   });
 
   it("returns C for thrombocytopenia regardless of areas", () => {

@@ -416,7 +416,7 @@ export function TreatmentWizard() {
           <Link
             href={`/${locale}`}
             className="flex items-center justify-center w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-400 dark:text-gray-500 active:scale-95 transition-all hover:text-abhh-burgundy flex-shrink-0"
-            aria-label="Voltar ao início"
+            aria-label={t("back")}
           >
             <ChevronLeft size={18} strokeWidth={2.5} />
           </Link>

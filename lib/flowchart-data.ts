@@ -157,7 +157,7 @@ export const furtherLinesFlowchart: FlowNode[] = [
     type: "decision",
     label: "Recaída sintomática? (critérios restritivos)",
     detail:
-      "Recaída assintomática não requer tratamento imediato. A indicação de re-tratamento segue critérios semelhantes à primeira linha (iwCLL/BGCLL), com atenção ao intervalo livre de progressão e terapias prévia utilizadas.",
+      "Recaída assintomática não requer tratamento imediato. A indicação de re-tratamento segue critérios semelhantes à primeira linha (iwCLL/BGCLL), com atenção ao intervalo livre de progressão e terapias prévias utilizadas.",
     children: [
       {
         condition: "Não — recaída assintomática",

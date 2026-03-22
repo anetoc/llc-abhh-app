@@ -106,7 +106,8 @@
         "low": "Low",
         "intermediate": "Intermediate",
         "high": "High"
-      }
+      },
+      "years": "years"
     },
     "cllIpi": {
       "title": "CLL-IPI Calculator",
@@ -125,6 +126,95 @@
       },
       "survival": "5-Year Survival",
       "classification": "Classification"
+    },
+    "flowchart": {
+      "decision": "DECISION",
+      "action": "ACTION",
+      "result": "TREATMENT",
+      "observation": "OBSERVATION"
+    },
+    "criteria": {
+      "header": "Criterion",
+      "iwcll": "iwCLL",
+      "bgcll": "BGCLL",
+      "rationale": "Rationale",
+      "legend": "Divergent criterion between guidelines",
+      "legendTap": "Tap to see rationale",
+      "rows": [
+        {
+          "criteria": "Bone marrow failure",
+          "iwcll": "Hb <10 g/dL or platelets <100×10⁹/L",
+          "bgcll": "Symptomatic anemia or thrombocytopenia",
+          "rationale": "iwCLL uses absolute quantitative thresholds; BGCLL prioritizes clinical impact regardless of numeric values, allowing greater clinical flexibility.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Splenomegaly",
+          "iwcll": "≥6 cm below costal margin, progressive or symptomatic",
+          "bgcll": "Symptomatic",
+          "rationale": "BGCLL does not require a defined minimum size — any symptomatic splenomegaly is sufficient, reflecting clinical variability.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Lymphadenopathy",
+          "iwcll": "≥10 cm, progressive or symptomatic",
+          "bgcll": "Massive and symptomatic",
+          "rationale": "iwCLL defines a 10 cm threshold; BGCLL adopts a qualitative criterion ('massive and symptomatic'), prioritizing functional impact.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Progressive lymphocytosis",
+          "iwcll": "≥50% in 2 months or doubling time <6 months",
+          "bgcll": "Not considered in isolation",
+          "rationale": "Isolated progressive lymphocytosis in BGCLL is not a treatment indication without other clinical criteria — avoids unnecessary treatment based on laboratory kinetics.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Autoimmune cytopenias",
+          "iwcll": "Unresponsive to corticosteroids",
+          "bgcll": "Unresponsive to corticosteroids or other therapies",
+          "rationale": "BGCLL broadens the criterion to include failure of other immunosuppressive therapies beyond corticosteroids.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Extranodal disease",
+          "iwcll": "Symptomatic infiltration or functional impairment",
+          "bgcll": "Not considered in isolation",
+          "rationale": "BGCLL does not include extranodal disease as an isolated treatment criterion.",
+          "isDifferent": true
+        },
+        {
+          "criteria": "Constitutional symptoms",
+          "iwcll": "Fever >38°C ≥2 weeks, night sweats, weight loss ≥10% in 6 months, severe fatigue (ECOG ≥2)",
+          "bgcll": "Significant weight loss, fatigue, fever, night sweats",
+          "rationale": "Both recognize constitutional symptoms as a criterion; iwCLL defines quantitative thresholds while BGCLL uses qualitative clinical judgment.",
+          "isDifferent": false
+        }
+      ]
+    },
+    "emergency": {
+      "severityHigh": "High",
+      "severityMedium": "Medium",
+      "severityLow": "Low",
+      "interactionAvoid": "AVOID",
+      "interactionCaution": "CAUTION",
+      "interactionNote": "NOTE",
+      "drug": "Drug",
+      "suspend": "Suspend",
+      "restart": "Restart: after adequate hemostasis (usually 1–3 days post-surgery)",
+      "days": "days",
+      "beforeProcedures": "Before procedures/surgery",
+      "notRequired": "Usually not necessary to suspend"
+    },
+    "rampUp": {
+      "title": "Venetoclax Ramp-Up — 5 weeks",
+      "week": "Week",
+      "tlsLabel": "TLS",
+      "tlsHigh": "High",
+      "tlsModerate": "Moderate",
+      "tlsLow": "Low",
+      "warningTitle": "Tumor Lysis Syndrome (TLS) Risk",
+      "warningText": "Assess TLS risk before starting (WBC, creatinine, uric acid, LDH, phosphate). Mandatory oral hydration 1–2 L/day. Prophylactic allopurinol during weeks 1–2. Monitor electrolytes 6–8h after the 1st dose of each level. Consider hospitalization in high risk (lymphocytes ≥25×10⁹/L or lymph node ≥5 cm)."
     }
   }
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { useTranslations } from "next-intl";
 import { AlertTriangle, AlertCircle, Info } from "lucide-react";
 
 // ── Section wrapper ──────────────────────────────────────────────────────────
@@ -29,30 +30,31 @@ export function EmergencySectionCard({ title, icon, children }: SectionCardProps
 
 type Severity = "high" | "medium" | "low";
 
-const severityStyles: Record<Severity, { badge: string; dot: string; label: string }> = {
+const severityStyles: Record<Severity, { badge: string; dot: string; tKey: string }> = {
   high: {
     badge: "bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300 border border-red-200 dark:border-red-800",
     dot: "bg-red-500",
-    label: "Alto",
+    tKey: "severityHigh",
   },
   medium: {
     badge: "bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800",
     dot: "bg-amber-500",
-    label: "Médio",
+    tKey: "severityMedium",
   },
   low: {
     badge: "bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 border border-green-200 dark:border-green-800",
     dot: "bg-green-500",
-    label: "Baixo",
+    tKey: "severityLow",
   },
 };
 
 export function SeverityBadge({ level }: { level: Severity }) {
+  const t = useTranslations("calculator.emergency");
   const s = severityStyles[level];
   return (
     <span className={`inline-flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-wider rounded-full px-2.5 py-0.5 ${s.badge}`}>
       <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${s.dot}`} />
-      {s.label}
+      {t(s.tKey)}
     </span>
   );
 }
@@ -136,20 +138,21 @@ type SuspensionRow = {
   note?: string;
 };
 
-const suspensionData: SuspensionRow[] = [
-  { drug: "Ibrutinib", days: "3–7 dias", note: "Antes de procedimentos/cirurgias" },
-  { drug: "Acalabrutinib", days: "3 dias", note: "Antes de procedimentos/cirurgias" },
-  { drug: "Zanubrutinib", days: "7 dias", note: "Antes de procedimentos/cirurgias" },
-  { drug: "Venetoclax", days: "—", note: "Geralmente não necessário suspender" },
-];
-
 export function SuspensionTable() {
+  const t = useTranslations("calculator.emergency");
+
+  const suspensionData: SuspensionRow[] = [
+    { drug: "Ibrutinib", days: `3–7 ${t("days")}`, note: t("beforeProcedures") },
+    { drug: "Acalabrutinib", days: `3 ${t("days")}`, note: t("beforeProcedures") },
+    { drug: "Zanubrutinib", days: `7 ${t("days")}`, note: t("beforeProcedures") },
+    { drug: "Venetoclax", days: "—", note: t("notRequired") },
+  ];
   return (
     <div className="overflow-hidden rounded-xl border border-gray-200 dark:border-gray-800">
       {/* Header */}
       <div className="grid grid-cols-[1fr_auto] gap-2 px-3 py-2 bg-gray-50 dark:bg-white/5 border-b border-gray-200 dark:border-gray-800">
-        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">Medicamento</span>
-        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest text-right">Suspender</span>
+        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest">{t("drug")}</span>
+        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest text-right">{t("suspend")}</span>
       </div>
       {suspensionData.map((row) => (
         <div
@@ -168,7 +171,7 @@ export function SuspensionTable() {
         </div>
       ))}
       <div className="px-3 py-2 bg-blue-50 dark:bg-blue-900/20 text-[9px] text-blue-700 dark:text-blue-300">
-        <strong>Reinício:</strong> após hemostasia adequada (geralmente 1–3 dias pós-cirurgia)
+        {t("restart")}
       </div>
     </div>
   );
@@ -178,18 +181,18 @@ export function SuspensionTable() {
 
 type InteractionSeverity = "avoid" | "caution" | "note";
 
-const interactionStyles: Record<InteractionSeverity, { pill: string; label: string }> = {
+const interactionStyles: Record<InteractionSeverity, { pill: string; tKey: string }> = {
   avoid: {
     pill: "bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300",
-    label: "EVITAR",
+    tKey: "interactionAvoid",
   },
   caution: {
     pill: "bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300",
-    label: "CUIDADO",
+    tKey: "interactionCaution",
   },
   note: {
     pill: "bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300",
-    label: "ATENÇÃO",
+    tKey: "interactionNote",
   },
 };
 
@@ -200,11 +203,12 @@ type InteractionRowProps = {
 };
 
 export function InteractionRow({ drug, severity, detail }: InteractionRowProps) {
+  const t = useTranslations("calculator.emergency");
   const s = interactionStyles[severity];
   return (
     <div className="flex items-start gap-2.5 py-2.5 border-b border-gray-100 dark:border-gray-800 last:border-0">
       <span className={`text-[8px] font-black uppercase tracking-wider rounded-md px-1.5 py-0.5 flex-shrink-0 mt-0.5 ${s.pill}`}>
-        {s.label}
+        {t(s.tKey)}
       </span>
       <div>
         <p className="text-[11px] font-bold text-gray-900 dark:text-gray-100">{drug}</p>
