@@ -1,0 +1,127 @@
+import { DrugCard } from "@/components/clinical/drug-card";
+import { RampUpTable } from "@/components/clinical/ramp-up-table";
+
+## Inhibidores de BTK (BTKi)
+
+<DrugCard
+  name="Ibrutinib"
+  className="BTKi"
+  dose="420 mg/día"
+  route="VO continuo"
+  monitoring={[
+    "Fibrilación auricular — ECG basal y periódico; considerar suspensión en FA sintomática de alto grado",
+    "Hipertensión arterial — monitorear PA en cada consulta; iniciar antihipertensivo si es necesario",
+    "Sangrado — evitar anticoagulantes y AINEs; suspender 3–7 días antes de cirugías",
+    "Infecciones oportunistas — considerar profilaxis para Pneumocystis y HSV en pacientes de alto riesgo",
+    "Exantema cutáneo — generalmente leve; evaluar suspensión si grado ≥3",
+    "Diarrea — manejo sintomático; raramente requiere suspensión",
+  ]}
+/>
+
+<DrugCard
+  name="Acalabrutinib"
+  className="BTKi"
+  dose="100 mg 2×/día"
+  route="VO continuo (cada 12h)"
+  monitoring={[
+    "Cefalea — efecto de clase, más frecuente en las primeras semanas; mejoría espontánea",
+    "Neutropenia — hemograma cada 4 semanas en el 1er año; reducción de dosis si grado ≥3",
+    "Fibrilación auricular — menor incidencia que ibrutinib; monitorear ECG periódicamente",
+    "Infecciones del tracto respiratorio superior — frecuentes; no requieren suspensión en casos leves",
+    "Evitar antiácidos (bloqueadores H2 o IBPs) 2h antes o 2h después de la dosis — reducen la absorción",
+  ]}
+/>
+
+<DrugCard
+  name="Zanubrutinib"
+  className="BTKi"
+  dose="160 mg 2×/día"
+  route="VO continuo (cada 12h)"
+  monitoring={[
+    "Neutropenia — monitorear hemograma; más frecuente que con acalabrutinib",
+    "Infecciones — vigilancia para bacterianas y oportunistas",
+    "Fibrilación auricular — menor incidencia que ibrutinib de 1ª generación",
+    "Hemorragia — mismas precauciones que los demás BTKi; suspender en el perioperatorio",
+    "Exantema — evaluar grado; suspensión en toxicidad ≥3",
+  ]}
+/>
+
+---
+
+## Inhibidor de BCL-2
+
+<DrugCard
+  name="Venetoclax"
+  className="BCL-2i"
+  dose="400 mg/día (dosis objetivo)"
+  route="VO con alimento rico en grasas"
+  monitoring={[
+    "Síndrome de lisis tumoral (SLT) — riesgo principal; ver tabla de escalada a continuación",
+    "Neutropenia — efecto dosis-dependiente; ajuste de dosis o uso de G-CSF si grado ≥3",
+    "Anemia y trombocitopenia — monitorear hemograma semanalmente durante las primeras 4 semanas",
+    "Infecciones — mayor riesgo con neutropenia; profilaxis oportunista en pacientes de alto riesgo",
+    "Interacciones medicamentosas — CYP3A4: azólicos, claritromicina aumentan nivel plasmático; ajustar dosis",
+    "Evitar pomelo y suplementos con hierba de San Juan (St. John's Wort)",
+  ]}
+/>
+
+### Escalada de Venetoclax
+
+La escalada en 5 semanas es **obligatoria** para reducir el riesgo de SLT. No debe acelerarse.
+
+<RampUpTable />
+
+---
+
+## Anticuerpo Anti-CD20
+
+<DrugCard
+  name="Obinutuzumab"
+  className="Anti-CD20"
+  dose="Ciclo 1: 100 mg D1 · 900 mg D2 · 1000 mg D8 · 1000 mg D15 | Ciclos 2–6: 1000 mg D1"
+  route="IV (infusión intravenosa)"
+  monitoring={[
+    "Reacciones infusionales — premedicar con corticosteroide, antihistamínico y paracetamol; tener adrenalina disponible",
+    "Hepatitis B — rastrear HBsAg y Anti-HBc antes de iniciar; profilaxis antiviral si es necesario",
+    "Neutropenia — especialmente nadir tras el ciclo 1; monitorear hemograma D8 y D15 del ciclo 1",
+    "Infusión D1 ciclo 1: iniciar con 25 mg/h; aumentar cada 30 min si se tolera hasta 400 mg/h",
+    "Infusión D2 ciclo 1 (900 mg): iniciar con 50 mg/h, aumentar hasta 400 mg/h",
+    "Ciclos 2–6: iniciar con 100 mg/h si se tolera; aumentar hasta 400 mg/h",
+  ]}
+/>
+
+<DrugCard
+  name="Rituximab"
+  className="Anti-CD20"
+  dose="375 mg/m² C1 · 500 mg/m² C2–6 (con venetoclax)"
+  route="IV (infusión intravenosa)"
+  monitoring={[
+    "Reacciones infusionales — premedicar; reducir velocidad o interrumpir si hay reacción",
+    "Hepatitis B — rastrear antes de iniciar; profilaxis si HBsAg+ o Anti-HBc+",
+    "Neutropenia tardía — puede ocurrir semanas después de la infusión",
+    "Hipogammaglobulinemia — monitorear IgG; considerar IVIG en infecciones recurrentes",
+  ]}
+/>
+
+---
+
+## Agente Alquilante
+
+<DrugCard
+  name="Clorambucilo"
+  className="Agente alquilante"
+  dose="0,5 mg/kg D1 y D15 de cada ciclo (con obinutuzumab)"
+  route="VO"
+  monitoring={[
+    "Mielosupresión — hemograma antes de cada ciclo; reducir dosis si neutrófilos < 1×10⁹/L",
+    "Náuseas — puede tomarse con alimentos; antieméticos si es necesario",
+    "Hepatotoxicidad — monitorear función hepática periódicamente",
+    "Riesgo de leucemia secundaria a largo plazo — relevante en pacientes jóvenes",
+  ]}
+/>
+
+---
+
+## Referencia
+
+Grupo Brasileño de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.

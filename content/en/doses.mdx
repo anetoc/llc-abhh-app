@@ -1,0 +1,127 @@
+import { DrugCard } from "@/components/clinical/drug-card";
+import { RampUpTable } from "@/components/clinical/ramp-up-table";
+
+## BTK Inhibitors (BTKi)
+
+<DrugCard
+  name="Ibrutinib"
+  className="BTKi"
+  dose="420 mg/day"
+  route="Oral, continuous"
+  monitoring={[
+    "Atrial fibrillation — baseline and periodic ECG; consider discontinuation in high-grade symptomatic AF",
+    "Arterial hypertension — monitor BP at each visit; initiate antihypertensive if needed",
+    "Bleeding — avoid anticoagulants and NSAIDs; hold 3–7 days before surgery",
+    "Opportunistic infections — consider Pneumocystis and HSV prophylaxis in high-risk patients",
+    "Skin rash — usually mild; evaluate discontinuation if grade ≥3",
+    "Diarrhea — symptomatic management; rarely requires discontinuation",
+  ]}
+/>
+
+<DrugCard
+  name="Acalabrutinib"
+  className="BTKi"
+  dose="100 mg twice daily"
+  route="Oral, continuous (every 12h)"
+  monitoring={[
+    "Headache — class effect, more frequent in the first few weeks; resolves spontaneously",
+    "Neutropenia — CBC every 4 weeks in year 1; dose reduction if grade ≥3",
+    "Atrial fibrillation — lower incidence than ibrutinib; monitor ECG periodically",
+    "Upper respiratory tract infections — frequent; do not require discontinuation in mild cases",
+    "Avoid antacids (H2 blockers or PPIs) 2h before or 2h after dose — reduce absorption",
+  ]}
+/>
+
+<DrugCard
+  name="Zanubrutinib"
+  className="BTKi"
+  dose="160 mg twice daily"
+  route="Oral, continuous (every 12h)"
+  monitoring={[
+    "Neutropenia — monitor CBC; more frequent than with acalabrutinib",
+    "Infections — surveillance for bacterial and opportunistic infections",
+    "Atrial fibrillation — lower incidence than 1st-generation ibrutinib",
+    "Hemorrhage — same precautions as other BTKi; hold perioperatively",
+    "Rash — evaluate grade; discontinue if toxicity ≥3",
+  ]}
+/>
+
+---
+
+## BCL-2 Inhibitor
+
+<DrugCard
+  name="Venetoclax"
+  className="BCL-2i"
+  dose="400 mg/day (target dose)"
+  route="Oral with a fatty meal"
+  monitoring={[
+    "Tumor lysis syndrome (TLS) — primary risk; see ramp-up table below",
+    "Neutropenia — dose-dependent effect; dose adjustment or G-CSF use if grade ≥3",
+    "Anemia and thrombocytopenia — monitor CBC weekly during the first 4 weeks",
+    "Infections — higher risk with neutropenia; opportunistic prophylaxis in high-risk patients",
+    "Drug interactions — CYP3A4: azoles, clarithromycin increase plasma levels; adjust dose",
+    "Avoid grapefruit and St. John's Wort supplements",
+  ]}
+/>
+
+### Venetoclax Ramp-Up
+
+The 5-week ramp-up is **mandatory** to reduce the risk of TLS. It must not be accelerated.
+
+<RampUpTable />
+
+---
+
+## Anti-CD20 Antibody
+
+<DrugCard
+  name="Obinutuzumab"
+  className="Anti-CD20"
+  dose="Cycle 1: 100 mg D1 · 900 mg D2 · 1000 mg D8 · 1000 mg D15 | Cycles 2–6: 1000 mg D1"
+  route="IV (intravenous infusion)"
+  monitoring={[
+    "Infusion reactions — pre-medicate with corticosteroid, antihistamine, and acetaminophen; have epinephrine available",
+    "Hepatitis B — screen HBsAg and Anti-HBc before starting; antiviral prophylaxis if needed",
+    "Neutropenia — especially nadir after cycle 1; monitor CBC on D8 and D15 of cycle 1",
+    "D1 cycle 1 infusion: start at 25 mg/h; increase every 30 min if tolerated up to 400 mg/h",
+    "D2 cycle 1 infusion (900 mg): start at 50 mg/h, increase up to 400 mg/h",
+    "Cycles 2–6: start at 100 mg/h if tolerated; increase up to 400 mg/h",
+  ]}
+/>
+
+<DrugCard
+  name="Rituximab"
+  className="Anti-CD20"
+  dose="375 mg/m² C1 · 500 mg/m² C2–6 (with venetoclax)"
+  route="IV (intravenous infusion)"
+  monitoring={[
+    "Infusion reactions — pre-medicate; reduce rate or interrupt if reaction occurs",
+    "Hepatitis B — screen before starting; prophylaxis if HBsAg+ or Anti-HBc+",
+    "Delayed neutropenia — may occur weeks after infusion",
+    "Hypogammaglobulinemia — monitor IgG; consider IVIG for recurrent infections",
+  ]}
+/>
+
+---
+
+## Alkylating Agent
+
+<DrugCard
+  name="Chlorambucil"
+  className="Alkylating agent"
+  dose="0.5 mg/kg D1 and D15 of each cycle (with obinutuzumab)"
+  route="Oral"
+  monitoring={[
+    "Myelosuppression — CBC before each cycle; reduce dose if neutrophils < 1×10⁹/L",
+    "Nausea — may be taken with food; antiemetics if needed",
+    "Hepatotoxicity — monitor liver function periodically",
+    "Secondary leukemia risk long-term — relevant in younger patients",
+  ]}
+/>
+
+---
+
+## Reference
+
+Brazilian CLL Group — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
