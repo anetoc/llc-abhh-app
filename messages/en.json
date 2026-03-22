@@ -81,6 +81,33 @@
     "no": "No"
   },
   "calculator": {
+    "staging": {
+      "title": "CLL Staging",
+      "description": "Binet and Rai — Clinical staging",
+      "tabBinet": "Binet",
+      "tabRai": "Rai",
+      "binet": {
+        "lymphoidAreas": "Lymphoid areas ≥ 3",
+        "lymphoidAreasHelp": "Cervical, axillary, inguinal, spleen, liver",
+        "anemia": "Anemia (Hb < 10 g/dL)",
+        "thrombocytopenia": "Thrombocytopenia (Plt < 100×10⁹/L)"
+      },
+      "rai": {
+        "lymphocytosis": "Lymphocytosis (> 5×10⁹/L)",
+        "lymphadenopathy": "Lymphadenopathy",
+        "organomegaly": "Organomegaly (spleen/liver)",
+        "anemia": "Anemia (Hb < 11 g/dL)",
+        "thrombocytopenia": "Thrombocytopenia (Plt < 100×10⁹/L)"
+      },
+      "stage": "Stage",
+      "risk": "Risk",
+      "medianSurvival": "Median survival",
+      "riskLevels": {
+        "low": "Low",
+        "intermediate": "Intermediate",
+        "high": "High"
+      }
+    },
     "cllIpi": {
       "title": "CLL-IPI Calculator",
       "factors": "Prognostic Factors",

@@ -53,10 +53,10 @@ const labelStyles: Record<FlowNode["type"], string> = {
 };
 
 const typeLabel: Record<FlowNode["type"], string> = {
-  decision: "DECISAO",
+  decision: "DECISÃO",
   action: "CONDUTA",
   result: "TRATAMENTO",
-  observation: "OBSERVACAO",
+  observation: "OBSERVAÇÃO",
 };
 
 export function FlowchartNode({ node, depth = 0 }: FlowchartNodeProps) {

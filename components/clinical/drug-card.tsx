@@ -75,8 +75,9 @@ export function DrugCard({
               {className}
             </span>
           </div>
-          <p className="text-[10px] text-gray-500 dark:text-gray-400 mt-1">
-            {dose} · {route}
+          <p className="text-[10px] text-gray-700 dark:text-gray-300 mt-1 font-semibold">
+            <span className="text-abhh-burgundy dark:text-red-400">{dose}</span>
+            <span className="text-gray-400 dark:text-gray-500 font-normal"> · {route}</span>
           </p>
         </div>
         <ChevronDown

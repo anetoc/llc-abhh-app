@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChapterLayout } from "@/components/atlas/chapter-layout";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
 
 export default async function SobrePage({
   params,
@@ -31,14 +32,19 @@ export default async function SobrePage({
           <p className="text-xs font-bold text-abhh-burgundy uppercase tracking-wide mb-2">
             Grupo Brasileiro de LLC
           </p>
-          <p className="text-[11px] text-gray-700 dark:text-gray-300 leading-relaxed">
-            O Grupo Brasileiro de Leucemia Linfocítica Crônica (BGCLL) é um grupo
-            colaborativo de especialistas brasileiros em hematologia dedicado ao
-            estudo e à otimização do manejo clínico da LLC no Brasil. O grupo
-            publica recomendações nacionais baseadas em evidências e desenvolve
-            pesquisa clínica própria com foco na realidade do sistema de saúde
-            brasileiro.
-          </p>
+          <ul className="flex flex-col gap-1.5">
+            {[
+              "Grupo colaborativo de especialistas brasileiros em hematologia",
+              "Dedicado ao estudo e manejo clínico da LLC no Brasil",
+              "Publica recomendações nacionais baseadas em evidências",
+              "Desenvolve pesquisa clínica com foco no sistema de saúde brasileiro",
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-2">
+                <span className="text-abhh-burgundy font-bold mt-0.5 flex-shrink-0 text-[10px]">·</span>
+                <span className="text-[11px] text-gray-700 dark:text-gray-300 leading-snug">{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* ABHH info */}
@@ -46,16 +52,31 @@ export default async function SobrePage({
           <p className="text-xs font-bold text-abhh-burgundy uppercase tracking-wide mb-2">
             ABHH
           </p>
-          <p className="text-[11px] text-gray-700 dark:text-gray-300 leading-relaxed">
-            A Associação Brasileira de Hematologia, Hemoterapia e Terapia Celular
-            (ABHH) é a principal sociedade científica brasileira de hematologia.
-            Este aplicativo é publicado sob o auspício da ABHH e do periódico
-            oficial{" "}
-            <span className="italic">
-              Hematology, Transfusion and Cell Therapy
-            </span>
-            .
+          <ul className="flex flex-col gap-1.5">
+            {[
+              "Principal sociedade científica brasileira de hematologia",
+              "Este app é publicado sob o auspício da ABHH",
+              "Periódico oficial: Hematology, Transfusion and Cell Therapy",
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-2">
+                <span className="text-abhh-burgundy font-bold mt-0.5 flex-shrink-0 text-[10px]">·</span>
+                <span className="text-[11px] text-gray-700 dark:text-gray-300 leading-snug">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Theme toggle */}
+        <div className="bg-white dark:bg-[#151829] dark:border dark:border-[#1e2240] rounded-card shadow-[0_1px_4px_rgba(0,0,0,0.04)] p-4">
+          <p className="text-xs font-bold text-abhh-burgundy uppercase tracking-wide mb-3">
+            Tema
           </p>
+          <div className="flex items-center justify-between">
+            <p className="text-[11px] text-gray-600 dark:text-gray-400">
+              Claro / Escuro / Sistema
+            </p>
+            <ThemeToggle />
+          </div>
         </div>
 
         {/* Disclaimer */}
@@ -63,14 +84,19 @@ export default async function SobrePage({
           <p className="text-xs font-bold text-amber-700 dark:text-amber-400 uppercase tracking-wide mb-2">
             Aviso Legal
           </p>
-          <p className="text-[11px] text-amber-800 dark:text-amber-300 leading-relaxed">
-            Este aplicativo é uma ferramenta educacional destinada a
-            profissionais de saúde. As informações apresentadas baseiam-se no
-            Consenso Brasileiro de LLC (2025) e não substituem o julgamento
-            clínico individual. O uso das recomendações deve considerar o
-            contexto clínico de cada paciente e a disponibilidade local de
-            medicamentos e exames.
-          </p>
+          <ul className="flex flex-col gap-1.5">
+            {[
+              "Ferramenta educacional para profissionais de saúde",
+              "Baseado no Consenso Brasileiro de LLC (2025)",
+              "Não substitui o julgamento clínico individual",
+              "Considerar disponibilidade local de medicamentos e exames",
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-2">
+                <span className="text-amber-600 font-bold mt-0.5 flex-shrink-0 text-[10px]">·</span>
+                <span className="text-[11px] text-amber-800 dark:text-amber-300 leading-snug">{item}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Credits */}

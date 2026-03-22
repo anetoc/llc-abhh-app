@@ -413,7 +413,13 @@ export function TreatmentWizard() {
             <ChevronLeft size={18} strokeWidth={2.5} />
           </button>
         ) : (
-          <div className="w-8 h-8 flex-shrink-0" />
+          <Link
+            href={`/${locale}`}
+            className="flex items-center justify-center w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-400 dark:text-gray-500 active:scale-95 transition-all hover:text-abhh-burgundy flex-shrink-0"
+            aria-label="Voltar ao início"
+          >
+            <ChevronLeft size={18} strokeWidth={2.5} />
+          </Link>
         )}
 
         <div className="flex-1 min-w-0">

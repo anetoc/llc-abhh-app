@@ -81,6 +81,33 @@
     "no": "Não"
   },
   "calculator": {
+    "staging": {
+      "title": "Estadiamento LLC",
+      "description": "Binet e Rai — Estadiamento clínico",
+      "tabBinet": "Binet",
+      "tabRai": "Rai",
+      "binet": {
+        "lymphoidAreas": "Áreas linfoides ≥ 3",
+        "lymphoidAreasHelp": "Cervical, axilar, inguinal, baço, fígado",
+        "anemia": "Anemia (Hb < 10 g/dL)",
+        "thrombocytopenia": "Trombocitopenia (Plaq < 100×10⁹/L)"
+      },
+      "rai": {
+        "lymphocytosis": "Linfocitose (> 5×10⁹/L)",
+        "lymphadenopathy": "Linfadenopatia",
+        "organomegaly": "Organomegalia (baço/fígado)",
+        "anemia": "Anemia (Hb < 11 g/dL)",
+        "thrombocytopenia": "Trombocitopenia (Plaq < 100×10⁹/L)"
+      },
+      "stage": "Estádio",
+      "risk": "Risco",
+      "medianSurvival": "Sobrevida mediana",
+      "riskLevels": {
+        "low": "Baixo",
+        "intermediate": "Intermediário",
+        "high": "Alto"
+      }
+    },
     "cllIpi": {
       "title": "Calculadora CLL-IPI",
       "factors": "Fatores Prognósticos",
