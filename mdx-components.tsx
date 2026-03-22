@@ -6,6 +6,8 @@ import { CriteriaComparison } from "@/components/clinical/criteria-comparison";
 import { RecommendationCard } from "@/components/clinical/recommendation-card";
 import { CollapsibleSection } from "@/components/clinical/collapsible-section";
 import { KeyFact } from "@/components/clinical/key-fact";
+import { SurvivalBar } from "@/components/clinical/survival-bar";
+import { RiskBadge } from "@/components/clinical/risk-badge";
 
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
@@ -17,5 +19,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     RecommendationCard,
     CollapsibleSection,
     KeyFact,
+    SurvivalBar,
+    RiskBadge,
   };
 }

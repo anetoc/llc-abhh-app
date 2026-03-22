@@ -143,7 +143,7 @@ export function CLLIPICalculator() {
                 key={row.group}
                 className={`flex items-center justify-between rounded-xl px-3 py-2.5 border transition-colors ${
                   isActive
-                    ? riskRowHighlight[row.group]
+                    ? `${riskRowHighlight[row.group]} border-l-2`
                     : "bg-gray-50 dark:bg-gray-800/40 border-transparent"
                 }`}
               >

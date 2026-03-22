@@ -75,10 +75,14 @@ export function DrugCard({
               {className}
             </span>
           </div>
-          <p className="text-[10px] text-gray-700 dark:text-gray-300 mt-1 font-semibold">
-            <span className="text-abhh-burgundy dark:text-red-400">{dose}</span>
-            <span className="text-gray-400 dark:text-gray-500 font-normal"> · {route}</span>
-          </p>
+          <div className="mt-2 flex items-baseline gap-2 flex-wrap">
+            <span
+              className={`text-base font-extrabold tabular-nums leading-none ${color.text}`}
+            >
+              {dose}
+            </span>
+            <span className="text-[9px] text-gray-400 dark:text-gray-500 font-normal">{route}</span>
+          </div>
         </div>
         <ChevronDown
           size={16}
@@ -88,7 +92,8 @@ export function DrugCard({
 
       {/* Expanded monitoring notes */}
       {expanded && (
-        <div className="px-4 pb-4 border-t border-gray-100 dark:border-gray-800 pt-3">
+        <div className="px-4 pb-4 pt-3">
+          <div className="border-t border-gray-100 dark:border-gray-800 mb-3" />
           <p className="text-[9px] font-bold text-gray-400 uppercase tracking-[2px] mb-2">
             Monitorização
           </p>
@@ -98,7 +103,7 @@ export function DrugCard({
                 <span className="text-abhh-burgundy dark:text-red-400 font-bold mt-0.5 flex-shrink-0 text-[10px]">
                   ·
                 </span>
-                <span className="text-[10px] text-gray-700 dark:text-gray-300 leading-snug">
+                <span className="text-[10px] text-gray-500 dark:text-gray-400 leading-snug">
                   {item}
                 </span>
               </li>

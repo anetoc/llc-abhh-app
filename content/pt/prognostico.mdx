@@ -17,17 +17,17 @@ import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-reac
       <tr className="border-t border-gray-100 dark:border-gray-800">
         <td className="px-3 py-2 font-bold text-abhh-burgundy">A</td>
         <td className="px-3 py-2">&lt; 3 áreas linfoides, sem anemia ou plaquetopenia</td>
-        <td className="px-3 py-2 text-center">&gt; 10 anos</td>
+        <td className="px-3 py-2"><RiskBadge level="low" label="Baixo" /><SurvivalBar percentage={100} label="> 10 anos" color="#19a855" /></td>
       </tr>
       <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
         <td className="px-3 py-2 font-bold text-abhh-burgundy">B</td>
         <td className="px-3 py-2">≥ 3 áreas linfoides, sem anemia ou plaquetopenia</td>
-        <td className="px-3 py-2 text-center">~7 anos</td>
+        <td className="px-3 py-2"><RiskBadge level="intermediate" label="Intermediário" /><SurvivalBar percentage={70} label="~7 anos" color="#e67e22" /></td>
       </tr>
       <tr className="border-t border-gray-100 dark:border-gray-800">
         <td className="px-3 py-2 font-bold text-abhh-burgundy">C</td>
         <td className="px-3 py-2">Hb &lt; 10 g/dL e/ou plaquetas &lt; 100×10⁹/L</td>
-        <td className="px-3 py-2 text-center">~5 anos</td>
+        <td className="px-3 py-2"><RiskBadge level="high" label="Alto" /><SurvivalBar percentage={50} label="~5 anos" color="#c41e24" /></td>
       </tr>
     </tbody>
   </table>
@@ -115,7 +115,26 @@ import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-reac
   </table>
 </div>
 
-**Grupos de risco:** Baixo (0–1) · Intermediário (2–3) · Alto (4–6) · Muito alto (7–10)
+**Grupos de risco e sobrevida em 5 anos:**
+
+<div className="flex flex-col gap-2 my-3">
+  <div className="flex items-center gap-3">
+    <span className="text-[10px] font-semibold text-gray-600 dark:text-gray-400 min-w-[90px]">Baixo (0–1)</span>
+    <div className="flex-1"><SurvivalBar percentage={93} label="93.2%" color="#19a855" /></div>
+  </div>
+  <div className="flex items-center gap-3">
+    <span className="text-[10px] font-semibold text-gray-600 dark:text-gray-400 min-w-[90px]">Intermediário (2–3)</span>
+    <div className="flex-1"><SurvivalBar percentage={79} label="79.3%" color="#3b82f6" /></div>
+  </div>
+  <div className="flex items-center gap-3">
+    <span className="text-[10px] font-semibold text-gray-600 dark:text-gray-400 min-w-[90px]">Alto (4–6)</span>
+    <div className="flex-1"><SurvivalBar percentage={63} label="63.3%" color="#e67e22" /></div>
+  </div>
+  <div className="flex items-center gap-3">
+    <span className="text-[10px] font-semibold text-gray-600 dark:text-gray-400 min-w-[90px]">Muito alto (7–10)</span>
+    <div className="flex-1"><SurvivalBar percentage={23} label="23.3%" color="#c41e24" /></div>
+  </div>
+</div>
 
 > Use o **Calculador CLL-IPI** para calcular e interpretar o índice.
 
