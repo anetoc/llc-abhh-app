@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "Consenso LLC",
+    "subtitle": "Grupo Brasileño de Leucemia Linfocítica Crónica",
+    "publisher": "ABHH · Hematol Transfus Cell Ther. 2025;47(2)",
+    "edition": "2ª Edición · 2025"
+  },
+  "nav": {
+    "home": "Inicio",
+    "calculators": "Calculadoras",
+    "papers": "Papers",
+    "about": "Acerca de"
+  },
+  "chapters": {
+    "diagnosis": { "title": "Diagnóstico", "description": "Criterios, inmuno, diferencial" },
+    "prognosis": { "title": "Pronóstico", "description": "Binet, Rai, CLL-IPI, IGHV" },
+    "treatment": { "title": "Tratamiento", "description": "Flujogramas, 1ª línea, recaída" },
+    "doses": { "title": "Dosis y Protocolos", "description": "BTKi, venetoclax, ramp-up" },
+    "bgcll": { "title": "Criterios BGCLL", "description": "Enfoque restrictivo brasileño" }
+  },
+  "quickAccess": {
+    "flowchart": "Flujograma 1ª Línea",
+    "cllIpi": "CLL-IPI",
+    "venetoclax": "Venetoclax Ramp-up"
+  },
+  "common": {
+    "back": "Volver",
+    "yes": "Sí",
+    "no": "No"
+  }
+}

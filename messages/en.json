@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "CLL Consensus",
+    "subtitle": "Brazilian Group of Chronic Lymphocytic Leukemia",
+    "publisher": "ABHH · Hematol Transfus Cell Ther. 2025;47(2)",
+    "edition": "2nd Edition · 2025"
+  },
+  "nav": {
+    "home": "Home",
+    "calculators": "Calculators",
+    "papers": "Papers",
+    "about": "About"
+  },
+  "chapters": {
+    "diagnosis": { "title": "Diagnosis", "description": "Criteria, immunophenotyping, differential" },
+    "prognosis": { "title": "Prognosis", "description": "Binet, Rai, CLL-IPI, IGHV" },
+    "treatment": { "title": "Treatment", "description": "Flowcharts, first-line, relapse" },
+    "doses": { "title": "Doses & Protocols", "description": "BTKi, venetoclax, ramp-up" },
+    "bgcll": { "title": "BGCLL Criteria", "description": "Brazilian restrictive approach" }
+  },
+  "quickAccess": {
+    "flowchart": "1st Line Flowchart",
+    "cllIpi": "CLL-IPI",
+    "venetoclax": "Venetoclax Ramp-up"
+  },
+  "common": {
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
