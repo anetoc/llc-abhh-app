@@ -21,7 +21,7 @@ export default async function CriteriosBgcllPage({
   const Content = content[locale] ?? content.pt;
 
   return (
-    <ChapterLayout backHref={`/${locale}`} title={t("bgcll.title")}>
+    <ChapterLayout backHref={`/${locale}`} title={t("bgcll.title")} accentColor="#7c3aed">
       <Content />
     </ChapterLayout>
   );

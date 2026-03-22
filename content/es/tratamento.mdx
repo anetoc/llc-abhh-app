@@ -2,7 +2,7 @@ import { Flowchart } from "@/components/clinical/flowchart";
 import { firstLineFlowchart, furtherLinesFlowchart } from "@/lib/flowchart-data";
 import { AlertTriangle, TrendingUp, FlaskConical, BookOpen } from "lucide-react";
 
-<CollapsibleSection title="Indicaciones de Tratamiento" subtitle="Criterios BGCLL — más restrictivos que iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Indicaciones de Tratamiento" subtitle="Criterios BGCLL — más restrictivos que iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
 
 **Binet A–B / Rai 0–II asintomáticos → observación activa (watch & wait)**
 
@@ -18,13 +18,13 @@ Al menos **uno** de los siguientes criterios debe estar presente:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Algoritmo de 1ª Línea" subtitle="Basado en del(17p)/TP53, aptitud e IGHV" icon={<TrendingUp size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Algoritmo de 1ª Línea" subtitle="Basado en del(17p)/TP53, aptitud e IGHV" icon={<TrendingUp size={18} />}>
 
 <Flowchart nodes={firstLineFlowchart} title="Algoritmo de 1ª Línea — BGCLL 2025" />
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Principales Clases de Agentes" subtitle="BTKi, BCL-2i y quimioinmunoterapia" icon={<FlaskConical size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Principales Clases de Agentes" subtitle="BTKi, BCL-2i y quimioinmunoterapia" icon={<FlaskConical size={18} />}>
 
 **Inhibidores de BTK (BTKi)** — bloquean la vía BCR, impidiendo la supervivencia de los linfocitos LLC
 
@@ -47,7 +47,7 @@ Al menos **uno** de los siguientes criterios debe estar presente:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Líneas Posteriores (Recaída/Refractario)" subtitle="Algoritmo post-primera línea" icon={<BookOpen size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Líneas Posteriores (Recaída/Refractario)" subtitle="Algoritmo post-primera línea" icon={<BookOpen size={18} />}>
 
 <Flowchart nodes={furtherLinesFlowchart} title="Algoritmo de Líneas Posteriores — BGCLL 2025" />
 

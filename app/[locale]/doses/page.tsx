@@ -21,7 +21,7 @@ export default async function DosesPage({
   const Content = content[locale] ?? content.pt;
 
   return (
-    <ChapterLayout backHref={`/${locale}`} title={t("doses.title")}>
+    <ChapterLayout backHref={`/${locale}`} title={t("doses.title")} accentColor="#e67e22">
       <Content />
     </ChapterLayout>
   );

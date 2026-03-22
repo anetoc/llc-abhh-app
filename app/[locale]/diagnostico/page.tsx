@@ -21,7 +21,7 @@ export default async function DiagnosticoPage({
   const Content = content[locale] ?? content.pt;
 
   return (
-    <ChapterLayout backHref={`/${locale}`} title={t("diagnosis.title")}>
+    <ChapterLayout backHref={`/${locale}`} title={t("diagnosis.title")} accentColor="#811519">
       <Content />
     </ChapterLayout>
   );

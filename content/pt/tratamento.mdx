@@ -2,7 +2,7 @@ import { Flowchart } from "@/components/clinical/flowchart";
 import { firstLineFlowchart, furtherLinesFlowchart } from "@/lib/flowchart-data";
 import { AlertTriangle, TrendingUp, FlaskConical, BookOpen } from "lucide-react";
 
-<CollapsibleSection title="Indicações de Tratamento" subtitle="Critérios BGCLL — mais restritivos que iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Indicações de Tratamento" subtitle="Critérios BGCLL — mais restritivos que iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
 
 **Binet A–B / Rai 0–II assintomáticos → observação ativa (watch & wait)**
 
@@ -18,13 +18,13 @@ Pelo menos **um** dos critérios abaixo deve estar presente:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Algoritmo de 1ª Linha" subtitle="Baseado em del(17p)/TP53, aptidão e IGHV" icon={<TrendingUp size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Algoritmo de 1ª Linha" subtitle="Baseado em del(17p)/TP53, aptidão e IGHV" icon={<TrendingUp size={18} />}>
 
 <Flowchart nodes={firstLineFlowchart} title="Algoritmo de 1ª Linha — BGCLL 2025" />
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Principais Classes de Agentes" subtitle="BTKi, BCL-2i e quimioimunoterapia" icon={<FlaskConical size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Principais Classes de Agentes" subtitle="BTKi, BCL-2i e quimioimunoterapia" icon={<FlaskConical size={18} />}>
 
 **Inibidores de BTK (BTKi)** — bloqueiam via BCR, impedindo sobrevida dos linfócitos LLC
 
@@ -47,7 +47,7 @@ Pelo menos **um** dos critérios abaixo deve estar presente:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Linhas Subsequentes (Recaída/Refratário)" subtitle="Algoritmo pós-1ª linha" icon={<BookOpen size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Linhas Subsequentes (Recaída/Refratário)" subtitle="Algoritmo pós-1ª linha" icon={<BookOpen size={18} />}>
 
 <Flowchart nodes={furtherLinesFlowchart} title="Algoritmo de Linhas Subsequentes — BGCLL 2025" />
 

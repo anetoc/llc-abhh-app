@@ -21,7 +21,7 @@ export default async function PrognosticoPage({
   const Content = content[locale] ?? content.pt;
 
   return (
-    <ChapterLayout backHref={`/${locale}`} title={t("prognosis.title")}>
+    <ChapterLayout backHref={`/${locale}`} title={t("prognosis.title")} accentColor="#1956a8">
       <Content />
     </ChapterLayout>
   );

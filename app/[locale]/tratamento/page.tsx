@@ -21,7 +21,7 @@ export default async function TratamentoPage({
   const Content = content[locale] ?? content.pt;
 
   return (
-    <ChapterLayout backHref={`/${locale}`} title={t("treatment.title")}>
+    <ChapterLayout backHref={`/${locale}`} title={t("treatment.title")} accentColor="#19a855">
       <Content />
     </ChapterLayout>
   );

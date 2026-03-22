@@ -2,7 +2,7 @@ import { Flowchart } from "@/components/clinical/flowchart";
 import { firstLineFlowchart, furtherLinesFlowchart } from "@/lib/flowchart-data";
 import { AlertTriangle, TrendingUp, FlaskConical, BookOpen } from "lucide-react";
 
-<CollapsibleSection title="Treatment Indications" subtitle="BGCLL criteria — more restrictive than iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Treatment Indications" subtitle="BGCLL criteria — more restrictive than iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
 
 **Binet A–B / Rai 0–II asymptomatic → active observation (watch & wait)**
 
@@ -18,13 +18,13 @@ At least **one** of the following criteria must be present:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="First-Line Algorithm" subtitle="Based on del(17p)/TP53, fitness, and IGHV" icon={<TrendingUp size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="First-Line Algorithm" subtitle="Based on del(17p)/TP53, fitness, and IGHV" icon={<TrendingUp size={18} />}>
 
 <Flowchart nodes={firstLineFlowchart} title="First-Line Algorithm — BGCLL 2025" />
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Main Drug Classes" subtitle="BTKi, BCL-2i, and chemoimmunotherapy" icon={<FlaskConical size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Main Drug Classes" subtitle="BTKi, BCL-2i, and chemoimmunotherapy" icon={<FlaskConical size={18} />}>
 
 **BTK Inhibitors (BTKi)** — block BCR signaling, preventing CLL lymphocyte survival
 
@@ -47,7 +47,7 @@ At least **one** of the following criteria must be present:
 
 </CollapsibleSection>
 
-<CollapsibleSection title="Subsequent Lines (Relapsed/Refractory)" subtitle="Post-first-line algorithm" icon={<BookOpen size={18} />}>
+<CollapsibleSection accentColor="#19a855" title="Subsequent Lines (Relapsed/Refractory)" subtitle="Post-first-line algorithm" icon={<BookOpen size={18} />}>
 
 <Flowchart nodes={furtherLinesFlowchart} title="Subsequent Lines Algorithm — BGCLL 2025" />
 
