@@ -30,5 +30,25 @@
     "back": "Back",
     "yes": "Yes",
     "no": "No"
+  },
+  "calculator": {
+    "cllIpi": {
+      "title": "CLL-IPI Calculator",
+      "factors": "Prognostic Factors",
+      "age": "Age > 65 years",
+      "stage": "Binet B/C or Rai I-IV",
+      "b2m": "β2-microglobulin > 3.5 mg/L",
+      "ighv": "IGHV unmutated",
+      "tp53": "del(17p) and/or TP53 mutation",
+      "score": "CLL-IPI Score",
+      "risk": {
+        "low": "Low Risk",
+        "intermediate": "Intermediate Risk",
+        "high": "High Risk",
+        "veryHigh": "Very High Risk"
+      },
+      "survival": "5-Year Survival",
+      "classification": "Classification"
+    }
   }
 }
