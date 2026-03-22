@@ -9,6 +9,7 @@ import { ThemeProvider } from "@/components/layout/theme-provider";
 import { TabBar } from "@/components/layout/tab-bar";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
 import { ThemeToggle } from "@/components/layout/theme-toggle";
+import { Logo } from "@/components/brand/logo";
 import "../globals.css";
 
 const montserrat = Montserrat({
@@ -54,8 +55,16 @@ export default async function LocaleLayout({
             <div className="max-w-[430px] mx-auto min-h-screen relative bg-abhh-cream dark:bg-abhh-dark phone-frame">
               {/* Sticky header with locale switcher and theme toggle */}
               <header className="sticky top-0 z-40 flex items-center justify-between px-4 py-2 bg-abhh-cream/80 dark:bg-abhh-dark/80 backdrop-blur-xl border-b border-gray-200/40 dark:border-gray-800/40">
-                <LocaleSwitcher />
-                <ThemeToggle />
+                <div className="flex items-center gap-2">
+                  <Logo size={28} />
+                  <span className="text-xs font-bold text-abhh-burgundy dark:text-abhh-accent tracking-widest">
+                    LLC
+                  </span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <LocaleSwitcher />
+                  <ThemeToggle />
+                </div>
               </header>
 
               {/* Main content with padding-bottom to clear the fixed TabBar */}

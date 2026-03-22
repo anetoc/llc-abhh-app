@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Burgundy background — safe zone extends to edges for maskable -->
+  <rect width="512" height="512" fill="#811519"/>
+
+  <!-- Outer cell membrane — dashed ring, white on burgundy -->
+  <circle cx="256" cy="218" r="172" stroke="white" stroke-width="20" fill="none" stroke-dasharray="18 28" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Cytoplasm subtle fill -->
+  <circle cx="256" cy="218" r="163" fill="white" opacity="0.06"/>
+
+  <!-- Nucleus -->
+  <circle cx="246" cy="210" r="110" fill="white" opacity="0.88"/>
+
+  <!-- Nuclear inner highlight -->
+  <circle cx="222" cy="182" r="54" fill="#811519" opacity="0.12"/>
+
+  <!-- Nucleolus -->
+  <circle cx="228" cy="192" r="19" fill="#811519" opacity="0.28"/>
+
+  <!-- "LLC" logotype — white on burgundy -->
+  <text
+    x="256"
+    y="467"
+    text-anchor="middle"
+    font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif"
+    font-weight="700"
+    font-size="87"
+    letter-spacing="31"
+    fill="white"
+    opacity="0.9"
+  >LLC</text>
+</svg>
