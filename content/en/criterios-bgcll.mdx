@@ -19,10 +19,29 @@ The **BGCLL** proposes more restrictive criteria than the iwCLL based on evidenc
 
 <CollapsibleSection title="Brazilian Cohort Evidence" subtitle="2,511 patients — Brazilian centers" icon={<TrendingUp size={18} />}>
 
-| Criterion used | Treated patients | 5-year OS |
-|---|---|---|
-| **Liberal** (standard iwCLL) | Higher proportion | **85%** |
-| **Restrictive** (BGCLL) | Lower proportion | **68%** |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Criterion used</th>
+        <th className="px-3 py-2 text-center font-bold">Treated patients</th>
+        <th className="px-3 py-2 text-center font-bold">5-year OS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">Liberal (standard iwCLL)</td>
+        <td className="px-3 py-2 text-center">Higher proportion</td>
+        <td className="px-3 py-2 text-center font-bold">85%</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold text-abhh-burgundy">Restrictive (BGCLL)</td>
+        <td className="px-3 py-2 text-center">Lower proportion</td>
+        <td className="px-3 py-2 text-center font-bold text-abhh-burgundy">68%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 > The restrictive criteria group showed lower OS — not because treatment was harmful, but because those patients had **genuinely higher-risk disease**, identified by the BGCLL qualitative criteria.
 

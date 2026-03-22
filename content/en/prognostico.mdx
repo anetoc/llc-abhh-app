@@ -4,23 +4,71 @@ import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-reac
 
 **Binet System** (preferred in Europe and Brazil)
 
-| Stage | Criterion | Median OS |
-|---|---|---|
-| **A** | < 3 lymphoid areas, no anemia or thrombocytopenia | > 10 years |
-| **B** | ≥ 3 lymphoid areas, no anemia or thrombocytopenia | ~7 years |
-| **C** | Hb < 10 g/dL and/or platelets < 100×10⁹/L | ~5 years |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Stage</th>
+        <th className="px-3 py-2 text-left font-bold">Criterion</th>
+        <th className="px-3 py-2 text-center font-bold">Median OS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">A</td>
+        <td className="px-3 py-2">&lt; 3 lymphoid areas, no anemia or thrombocytopenia</td>
+        <td className="px-3 py-2 text-center">&gt; 10 years</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">B</td>
+        <td className="px-3 py-2">≥ 3 lymphoid areas, no anemia or thrombocytopenia</td>
+        <td className="px-3 py-2 text-center">~7 years</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">C</td>
+        <td className="px-3 py-2">Hb &lt; 10 g/dL and/or platelets &lt; 100×10⁹/L</td>
+        <td className="px-3 py-2 text-center">~5 years</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 *Lymphoid areas: cervical, axillary, inguinal (bilateral = 1 area each), liver, spleen.*
 
 **Rai System** (preferred in the US)
 
-| Stage | Criterion |
-|---|---|
-| **0** | Lymphocytosis only |
-| **I** | + Lymphadenopathy |
-| **II** | + Hepato/splenomegaly |
-| **III** | + Anemia (Hb < 11 g/dL) |
-| **IV** | + Thrombocytopenia (platelets < 100×10⁹/L) |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Stage</th>
+        <th className="px-3 py-2 text-left font-bold">Criterion</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">0</td>
+        <td className="px-3 py-2">Lymphocytosis only</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">I</td>
+        <td className="px-3 py-2">+ Lymphadenopathy</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">II</td>
+        <td className="px-3 py-2">+ Hepato/splenomegaly</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">III</td>
+        <td className="px-3 py-2">+ Anemia (Hb &lt; 11 g/dL)</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">IV</td>
+        <td className="px-3 py-2">+ Thrombocytopenia (platelets &lt; 100×10⁹/L)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 > Use the **Staging Calculator** in the calculators section for interactive Binet and Rai calculation.
 
@@ -28,13 +76,44 @@ import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-reac
 
 <CollapsibleSection title="CLL-IPI" subtitle="International Prognostic Index — 5 factors" icon={<TrendingUp size={18} />}>
 
-| Factor | Risk Criterion | Points |
-|---|---|---|
-| Age | > 65 years | 1 |
-| Clinical stage | Binet B–C / Rai I–IV | 1 |
-| β2-microglobulin | > 3.5 mg/L | 2 |
-| IGHV status | Unmutated | 2 |
-| TP53 | del(17p) and/or TP53 mutation | 4 |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Factor</th>
+        <th className="px-3 py-2 text-left font-bold">Risk Criterion</th>
+        <th className="px-3 py-2 text-center font-bold">Points</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2">Age</td>
+        <td className="px-3 py-2">&gt; 65 years</td>
+        <td className="px-3 py-2 text-center font-bold">1</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2">Clinical stage</td>
+        <td className="px-3 py-2">Binet B–C / Rai I–IV</td>
+        <td className="px-3 py-2 text-center font-bold">1</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2">β2-microglobulin</td>
+        <td className="px-3 py-2">&gt; 3.5 mg/L</td>
+        <td className="px-3 py-2 text-center font-bold">2</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2">IGHV status</td>
+        <td className="px-3 py-2">Unmutated</td>
+        <td className="px-3 py-2 text-center font-bold">2</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2">TP53</td>
+        <td className="px-3 py-2">del(17p) and/or TP53 mutation</td>
+        <td className="px-3 py-2 text-center font-bold text-abhh-burgundy">4</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **Risk groups:** Low (0–1) · Intermediate (2–3) · High (4–6) · Very high (7–10)
 
@@ -60,14 +139,49 @@ import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-reac
 
 <CollapsibleSection title="Chromosomal Aberrations (FISH)" subtitle="Diagnostic and prognostic panel" icon={<FlaskConical size={18} />}>
 
-| Alteration | Frequency | Prognostic Impact |
-|---|---|---|
-| **del(13q) isolated** | ~55% | Favorable — OS similar to general population |
-| **Trisomy 12** | ~15% | Intermediate |
-| **del(11q)** | ~18% | Intermediate-unfavorable |
-| **Complex karyotype** | ~5–10% | Unfavorable |
-| **del(17p)** | ~7% | Unfavorable — resistant to chemotherapy |
-| **TP53 mutation** | ~5–8% (1st line), up to 40% (relapse) | Very unfavorable |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Alteration</th>
+        <th className="px-3 py-2 text-center font-bold">Frequency</th>
+        <th className="px-3 py-2 text-left font-bold">Prognostic Impact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">del(13q) isolated</td>
+        <td className="px-3 py-2 text-center">~55%</td>
+        <td className="px-3 py-2 text-emerald-700 dark:text-emerald-400">Favorable — OS similar to general population</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">Trisomy 12</td>
+        <td className="px-3 py-2 text-center">~15%</td>
+        <td className="px-3 py-2 text-amber-700 dark:text-amber-400">Intermediate</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">del(11q)</td>
+        <td className="px-3 py-2 text-center">~18%</td>
+        <td className="px-3 py-2 text-amber-700 dark:text-amber-400">Intermediate-unfavorable</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">Complex karyotype</td>
+        <td className="px-3 py-2 text-center">~5–10%</td>
+        <td className="px-3 py-2 text-red-700 dark:text-red-400">Unfavorable</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">del(17p)</td>
+        <td className="px-3 py-2 text-center">~7%</td>
+        <td className="px-3 py-2 text-red-700 dark:text-red-400">Unfavorable — resistant to chemotherapy</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">TP53 mutation</td>
+        <td className="px-3 py-2 text-center">~5–8% (1st line), up to 40% (relapse)</td>
+        <td className="px-3 py-2 font-bold text-red-700 dark:text-red-400">Very unfavorable</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 </CollapsibleSection>
 

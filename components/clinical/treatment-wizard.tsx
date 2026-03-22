@@ -435,13 +435,17 @@ export function TreatmentWizard() {
             locale={locale}
           />
         ) : (
-          <StepCard
-            step={currentStep}
-            stepIndex={currentStepIndex}
-            totalSteps={estimatedTotal}
-            currentAnswer={getCurrentStepAnswer()}
-            onAnswer={handleAnswer}
-          />
+          <div className="min-h-[60vh] flex items-center justify-center">
+            <div className="w-full">
+              <StepCard
+                step={currentStep}
+                stepIndex={currentStepIndex}
+                totalSteps={estimatedTotal}
+                currentAnswer={getCurrentStepAnswer()}
+                onAnswer={handleAnswer}
+              />
+            </div>
+          </div>
         )}
       </div>
     </main>

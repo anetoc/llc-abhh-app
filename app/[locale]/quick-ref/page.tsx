@@ -20,7 +20,7 @@ export default async function QuickRefPage({
   const t = await getTranslations("quickRef");
 
   return (
-    <main className="min-h-screen pb-24 pt-4">
+    <main className="min-h-screen pb-32 pt-4">
       {/* Header */}
       <div className="flex items-center gap-2 px-4 mb-2">
         <Link href={`/${locale}`} className="text-abhh-burgundy hover:text-abhh-accent transition-colors">

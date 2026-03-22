@@ -43,12 +43,54 @@ import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lu
 
 <CollapsibleSection title="Diagnóstico Diferencial" subtitle="Marcadores imunofenotípicos" icon={<FlaskConical size={18} />}>
 
-| Entidade | CD5 | CD23 | CD200 | FMC7 | CD79b |
-|---|---|---|---|---|---|
-| **LLC** | + | + | forte | – | fraco |
-| **LCM** | + | – | – | + | forte |
-| **LLC/PL** | + | +/– | + | +/– | fraco/+ |
-| **LZM esplênica** | – | – | – | + | forte |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Entidade</th>
+        <th className="px-3 py-2 text-center font-bold">CD5</th>
+        <th className="px-3 py-2 text-center font-bold">CD23</th>
+        <th className="px-3 py-2 text-center font-bold">CD200</th>
+        <th className="px-3 py-2 text-center font-bold">FMC7</th>
+        <th className="px-3 py-2 text-center font-bold">CD79b</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">LLC</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">forte</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">fraco</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">LCM</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">forte</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">LLC/PL</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+/–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+/–</td>
+        <td className="px-3 py-2 text-center">fraco/+</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">LZM esplênica</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">forte</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **Linfoma de células do manto (LCM)** — principal diferencial CD5⁺. Distingue-se por CD23⁻, CD200⁻, FMC7⁺, ciclina D1⁺ e t(11;14).
 

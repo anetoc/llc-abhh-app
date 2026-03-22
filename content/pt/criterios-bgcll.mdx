@@ -19,10 +19,29 @@ O **BGCLL** propõe critérios mais restritivos que o iwCLL com base em evidênc
 
 <CollapsibleSection title="Evidência da Coorte Brasileira" subtitle="2.511 pacientes — centros brasileiros" icon={<TrendingUp size={18} />}>
 
-| Critério usado | Pacientes tratados | SG em 5 anos |
-|---|---|---|
-| **Liberal** (iwCLL padrão) | Maior proporção | **85%** |
-| **Restritivo** (BGCLL) | Menor proporção | **68%** |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Critério usado</th>
+        <th className="px-3 py-2 text-center font-bold">Pacientes tratados</th>
+        <th className="px-3 py-2 text-center font-bold">SG em 5 anos</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">Liberal (iwCLL padrão)</td>
+        <td className="px-3 py-2 text-center">Maior proporção</td>
+        <td className="px-3 py-2 text-center font-bold">85%</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold text-abhh-burgundy">Restritivo (BGCLL)</td>
+        <td className="px-3 py-2 text-center">Menor proporção</td>
+        <td className="px-3 py-2 text-center font-bold text-abhh-burgundy">68%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 > O grupo restritivo apresentou menor SG — não porque o tratamento foi prejudicial, mas porque esses pacientes tinham **doença de maior risco clínico real**, identificado pelos critérios qualitativos do BGCLL.
 

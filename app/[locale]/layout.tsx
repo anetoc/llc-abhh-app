@@ -8,7 +8,6 @@ import { notFound } from "next/navigation";
 import { ThemeProvider } from "@/components/layout/theme-provider";
 import { TabBar } from "@/components/layout/tab-bar";
 import { LocaleSwitcher } from "@/components/layout/locale-switcher";
-import { ThemeToggle } from "@/components/layout/theme-toggle";
 import { Logo } from "@/components/brand/logo";
 import "../globals.css";
 
@@ -63,7 +62,6 @@ export default async function LocaleLayout({
                 </div>
                 <div className="flex items-center gap-2">
                   <LocaleSwitcher />
-                  <ThemeToggle />
                 </div>
               </header>
 

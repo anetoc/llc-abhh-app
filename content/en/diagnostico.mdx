@@ -43,12 +43,54 @@ import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lu
 
 <CollapsibleSection title="Differential Diagnosis" subtitle="Immunophenotypic markers" icon={<FlaskConical size={18} />}>
 
-| Entity | CD5 | CD23 | CD200 | FMC7 | CD79b |
-|---|---|---|---|---|---|
-| **CLL** | + | + | bright | – | dim |
-| **MCL** | + | – | – | + | bright |
-| **CLL/PL** | + | +/– | + | +/– | dim/+ |
-| **Splenic MZL** | – | – | – | + | bright |
+<div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 my-2">
+  <table className="w-full text-[11px]">
+    <thead>
+      <tr className="bg-gray-50 dark:bg-gray-800/50">
+        <th className="px-3 py-2 text-left font-bold">Entity</th>
+        <th className="px-3 py-2 text-center font-bold">CD5</th>
+        <th className="px-3 py-2 text-center font-bold">CD23</th>
+        <th className="px-3 py-2 text-center font-bold">CD200</th>
+        <th className="px-3 py-2 text-center font-bold">FMC7</th>
+        <th className="px-3 py-2 text-center font-bold">CD79b</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-bold text-abhh-burgundy">CLL</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">bright</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">dim</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">MCL</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">bright</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800">
+        <td className="px-3 py-2 font-semibold">CLL/PL</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+/–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">+/–</td>
+        <td className="px-3 py-2 text-center">dim/+</td>
+      </tr>
+      <tr className="border-t border-gray-100 dark:border-gray-800 bg-gray-50/50 dark:bg-gray-800/20">
+        <td className="px-3 py-2 font-semibold">Splenic MZL</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">–</td>
+        <td className="px-3 py-2 text-center">+</td>
+        <td className="px-3 py-2 text-center">bright</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 **Mantle cell lymphoma (MCL)** — main CD5⁺ differential. Distinguished by CD23⁻, CD200⁻, FMC7⁺, cyclin D1⁺, and t(11;14).
 
