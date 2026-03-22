@@ -19,6 +19,12 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   title: "Consenso LLC — ABHH",
   description: "Consenso Brasileiro de Leucemia Linfocítica Crônica",
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "LLC",
+  },
 };
 
 export function generateStaticParams() {
