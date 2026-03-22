@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { locales, type Locale } from "@/i18n/config";
 import { notFound } from "next/navigation";
+import { ThemeProvider } from "@/components/layout/theme-provider";
 import "../globals.css";
 
 const montserrat = Montserrat({
@@ -36,10 +37,12 @@ export default async function LocaleLayout({
   const messages = (await import(`../../messages/${locale}.json`)).default;
 
   return (
-    <html lang={locale} className={montserrat.variable}>
+    <html lang={locale} className={montserrat.variable} suppressHydrationWarning>
       <body className="font-sans bg-abhh-cream dark:bg-abhh-dark text-gray-900 dark:text-gray-100 antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
-          {children}
+          <ThemeProvider>
+            {children}
+          </ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>
