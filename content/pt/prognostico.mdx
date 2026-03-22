@@ -1,18 +1,18 @@
-## Estadiamento Clínico
+import { TrendingUp, Scale, Microscope, FlaskConical, Shield } from "lucide-react";
 
-Dois sistemas são utilizados em paralelo. O estadiamento é baseado apenas no exame físico e hemograma — sem necessidade de TC.
+<CollapsibleSection title="Estadiamento Clínico" subtitle="Binet e Rai — sem necessidade de TC" defaultOpen={true} icon={<Scale size={18} />}>
 
-### Sistema de Binet (preferido na Europa e Brasil)
+**Sistema de Binet** (preferido na Europa e Brasil)
 
 | Estágio | Critério | Mediana de SG |
 |---|---|---|
-| **A** | < 3 áreas linfoides acometidas, sem anemia ou trombocitopenia | > 10 anos |
-| **B** | ≥ 3 áreas linfoides acometidas, sem anemia ou trombocitopenia | ~7 anos |
+| **A** | < 3 áreas linfoides, sem anemia ou plaquetopenia | > 10 anos |
+| **B** | ≥ 3 áreas linfoides, sem anemia ou plaquetopenia | ~7 anos |
 | **C** | Hb < 10 g/dL e/ou plaquetas < 100×10⁹/L | ~5 anos |
 
 *Áreas linfoides: cervical, axilar, inguinal (bilaterais = 1 área cada), fígado, baço.*
 
-### Sistema de Rai (preferido nos EUA)
+**Sistema de Rai** (preferido nos EUA)
 
 | Estágio | Critério |
 |---|---|
@@ -22,13 +22,11 @@ Dois sistemas são utilizados em paralelo. O estadiamento é baseado apenas no e
 | **III** | + Anemia (Hb < 11 g/dL) |
 | **IV** | + Trombocitopenia (plaquetas < 100×10⁹/L) |
 
-> Para calcular o estágio de Binet e Rai interativamente, use o **Calculador de Estadiamento** disponível nas calculadoras.
+> Use o **Calculador de Estadiamento** nas calculadoras para calcular Binet e Rai interativamente.
 
----
+</CollapsibleSection>
 
-## CLL-IPI (Índice Prognóstico Internacional)
-
-O CLL-IPI integra **5 fatores independentes** para estratificação de risco ao diagnóstico:
+<CollapsibleSection title="CLL-IPI" subtitle="Índice Prognóstico Internacional — 5 fatores" icon={<TrendingUp size={18} />}>
 
 | Fator | Critério de Risco | Pontos |
 |---|---|---|
@@ -40,22 +38,27 @@ O CLL-IPI integra **5 fatores independentes** para estratificação de risco ao 
 
 **Grupos de risco:** Baixo (0–1) · Intermediário (2–3) · Alto (4–6) · Muito alto (7–10)
 
-> Use o **Calculador CLL-IPI** para calcular o índice e interpretar o prognóstico do paciente.
+> Use o **Calculador CLL-IPI** para calcular e interpretar o índice.
 
----
+</CollapsibleSection>
 
-## Status Mutacional de IGHV
+<CollapsibleSection title="Status Mutacional de IGHV" subtitle="Marcador prognóstico molecular mais estabelecido" icon={<Microscope size={18} />}>
 
-O status mutacional das cadeias pesadas de imunoglobulinas (IGHV) é o marcador prognóstico molecular mais estabelecido na LLC.
+- **IGHV mutado** (≥2% divergência da linha germinativa)
+  - Prognóstico favorável
+  - Melhor resposta a quimioterapia (FCR)
+  - Remissões mais duradouras
 
-- **IGHV mutado** (≥2% de divergência da linha germinativa): prognóstico favorável, melhor resposta a quimioterapia (FCR), remissões mais duradouras
-- **IGHV não mutado** (< 2% de divergência): doença mais agressiva, menor benefício de FCR, preferência por BTKi ou venetoclax
+- **IGHV não mutado** (< 2% divergência)
+  - Doença mais agressiva
+  - Menor benefício de FCR
+  - Preferência por BTKi ou venetoclax
 
-> O status de IGHV deve ser avaliado antes da primeira linha de tratamento.
+> Avaliar **antes da primeira linha** de tratamento.
 
----
+</CollapsibleSection>
 
-## Aberrações Cromossômicas (FISH)
+<CollapsibleSection title="Aberrações Cromossômicas (FISH)" subtitle="Painel diagnóstico e prognóstico" icon={<FlaskConical size={18} />}>
 
 | Alteração | Frequência | Impacto Prognóstico |
 |---|---|---|
@@ -66,9 +69,9 @@ O status mutacional das cadeias pesadas de imunoglobulinas (IGHV) é o marcador 
 | **del(17p)** | ~7% | Desfavorável — resiste a quimioterapia |
 | **Mutação TP53** | ~5–8% (1ª linha), até 40% (recaída) | Muito desfavorável |
 
----
+</CollapsibleSection>
 
-## Recomendações de Estratificação (BGCLL)
+<CollapsibleSection title="Recomendações de Estratificação (BGCLL)" subtitle="Obrigatório antes do tratamento" icon={<Shield size={18} />}>
 
 <RecommendationCard level="mandatory" title="Avaliação de del(17p) e TP53 antes da 1ª linha">
   FISH para del(17p) e sequenciamento de TP53 são obrigatórios antes do início de qualquer tratamento. Presença de qualquer uma dessas alterações contraindicada quimioterapia.
@@ -86,8 +89,4 @@ O status mutacional das cadeias pesadas de imunoglobulinas (IGHV) é o marcador 
   del(13q), trissomia 12, del(11q), del(17p). Cariótipo convencional com estimulação (CpG + IL-2) é recomendado para detectar cariótipo complexo.
 </RecommendationCard>
 
----
-
-## Referência
-
-Grupo Brasileiro de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

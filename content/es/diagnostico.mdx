@@ -1,25 +1,26 @@
-## Presentación Clínica
+import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lucide-react";
 
-La LLC se diagnostica frecuentemente de forma incidental en exámenes de laboratorio de rutina. Aproximadamente el **60% de los pacientes son asintomáticos** en el diagnóstico.
+<CollapsibleSection title="Presentación Clínica" subtitle="Hallazgos al diagnóstico" defaultOpen={true} icon={<Stethoscope size={18} />}>
 
-Hallazgos clínicos típicos:
-
-- **Linfadenopatía** — presente en ~80% de los casos, generalmente cervical, axilar o inguinal
-- **Esplenomegalia** — presente en ~50% de los casos
+- **~60%** asintomáticos al diagnóstico — hallazgo incidental
+- **Linfadenopatía** ~80% (cervical, axilar, inguinal)
+- **Esplenomegalia** ~50%
 - **Hepatomegalia** — menos frecuente
-- **Síntomas B** — fiebre, sudoración nocturna, pérdida involuntaria de peso ≥10% en 6 meses (su presencia sugiere transformación o enfermedad avanzada)
+- **Síntomas B** — fiebre, sudoración nocturna, pérdida ≥10% peso en 6 meses → sugiere transformación o enfermedad avanzada
 
----
+</CollapsibleSection>
 
-## Criterios Diagnósticos
+<CollapsibleSection title="Criterios Diagnósticos" subtitle="Inmunofenotipificación obligatoria" icon={<Microscope size={18} />}>
 
-El diagnóstico requiere la demostración de **linfocitos B monoclonales CD5⁺/CD23⁺ > 5×10⁹/L** en sangre periférica durante un período superior a **3 meses**, con un perfil inmunofenotípico característico.
+- **Linfocitos B monoclonales CD5⁺/CD23⁺ > 5×10⁹/L** en sangre periférica
+- Durante un período superior a **3 meses**
+- Con perfil inmunofenotípico característico
+- Morfología: linfocitos pequeños maduros, cromatina condensada
+- Sombras de Gumprecht (smudge cells) — típicas, no patognomónicas
 
-Morfología: linfocitos pequeños de aspecto maduro, con cromatina condensada. La presencia de sombras de Gumprecht (smudge cells) es típica, pero no patognomónica.
+</CollapsibleSection>
 
----
-
-## Recomendaciones del BGCLL
+<CollapsibleSection title="Recomendaciones del BGCLL" subtitle="Evaluación diagnóstica" icon={<Shield size={18} />}>
 
 <RecommendationCard level="mandatory" title="Evaluación morfológica del frotis de sangre periférica">
   Hemograma completo con diferencial y análisis morfológico del frotis de sangre periférica en todo paciente con sospecha de LLC.
@@ -38,9 +39,9 @@ Morfología: linfocitos pequeños de aspecto maduro, con cromatina condensada. L
   </ul>
 </RecommendationCard>
 
----
+</CollapsibleSection>
 
-## Diagnóstico Diferencial
+<CollapsibleSection title="Diagnóstico Diferencial" subtitle="Marcadores inmunofenotípicos" icon={<FlaskConical size={18} />}>
 
 | Entidad | CD5 | CD23 | CD200 | FMC7 | CD79b |
 |---|---|---|---|---|---|
@@ -49,18 +50,14 @@ Morfología: linfocitos pequeños de aspecto maduro, con cromatina condensada. L
 | **LLC/PL** | + | +/– | + | +/– | débil/+ |
 | **LZM esplénico** | – | – | – | + | intenso |
 
-> **El linfoma de células del manto (LCM)** es el principal diagnóstico diferencial de la LLC CD5⁺. Se distingue por la negatividad de CD23 y CD200, positividad de FMC7 y ciclina D1, y la translocación t(11;14).
+**Linfoma de células del manto (LCM)** — principal diferencial CD5⁺. Se distingue por CD23⁻, CD200⁻, FMC7⁺, ciclina D1⁺ y t(11;14).
 
----
+</CollapsibleSection>
 
-## Exámenes NO indicados en la rutina
+<CollapsibleSection title="Exámenes NO indicados en la rutina" subtitle="Evitar solicitudes innecesarias" icon={<AlertTriangle size={18} />}>
 
-- **Biopsia de médula ósea** — no necesaria para el diagnóstico; reservar para la investigación de citopenias inexplicadas
-- **TC/RM/PET-CT** — no indicados en la evaluación inicial de rutina; considerar en casos seleccionados con sospecha de transformación (síndrome de Richter)
-- **LDH y β2-microglobulina** — útiles para el pronóstico, no para el diagnóstico
+- **Biopsia de médula ósea** — no necesaria para el diagnóstico; reservar para citopenias inexplicadas
+- **TC/RM/PET-CT** — no indicados en la evaluación inicial; considerar solo con sospecha de transformación (síndrome de Richter)
+- **LDH y β2-microglobulina** — valor pronóstico, no diagnóstico
 
----
-
-## Referencia
-
-Grupo Brasileño de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

@@ -1,25 +1,26 @@
-## Clinical Presentation
+import { Stethoscope, Microscope, FlaskConical, AlertTriangle, Shield } from "lucide-react";
 
-CLL is frequently diagnosed incidentally on routine laboratory tests. Approximately **60% of patients are asymptomatic** at diagnosis.
+<CollapsibleSection title="Clinical Presentation" subtitle="Findings at diagnosis" defaultOpen={true} icon={<Stethoscope size={18} />}>
 
-Typical clinical findings:
-
-- **Lymphadenopathy** — present in ~80% of cases, usually cervical, axillary, or inguinal
-- **Splenomegaly** — present in ~50% of cases
+- **~60%** asymptomatic at diagnosis — incidental finding
+- **Lymphadenopathy** ~80% (cervical, axillary, inguinal)
+- **Splenomegaly** ~50%
 - **Hepatomegaly** — less frequent
-- **B symptoms** — fever, night sweats, involuntary weight loss ≥10% over 6 months (presence suggests transformation or advanced disease)
+- **B symptoms** — fever, night sweats, weight loss ≥10% over 6 months → suggests transformation or advanced disease
 
----
+</CollapsibleSection>
 
-## Diagnostic Criteria
+<CollapsibleSection title="Diagnostic Criteria" subtitle="Immunophenotyping mandatory" icon={<Microscope size={18} />}>
 
-Diagnosis requires demonstration of **monoclonal CD5⁺/CD23⁺ B lymphocytes > 5×10⁹/L** in peripheral blood for more than **3 months**, with a characteristic immunophenotypic profile.
+- **Monoclonal CD5⁺/CD23⁺ B lymphocytes > 5×10⁹/L** in peripheral blood
+- For more than **3 months**
+- With characteristic immunophenotypic profile
+- Morphology: small mature-appearing lymphocytes with condensed chromatin
+- Gumprecht shadows (smudge cells) — typical, not pathognomonic
 
-Morphology: small mature-appearing lymphocytes with condensed chromatin. Gumprecht shadows (smudge cells) are typical, but not pathognomonic.
+</CollapsibleSection>
 
----
-
-## BGCLL Recommendations
+<CollapsibleSection title="BGCLL Recommendations" subtitle="Diagnostic workup" icon={<Shield size={18} />}>
 
 <RecommendationCard level="mandatory" title="Morphological evaluation of peripheral blood smear">
   Complete blood count with differential and morphological analysis of the peripheral blood smear in all patients with suspected CLL.
@@ -38,9 +39,9 @@ Morphology: small mature-appearing lymphocytes with condensed chromatin. Gumprec
   </ul>
 </RecommendationCard>
 
----
+</CollapsibleSection>
 
-## Differential Diagnosis
+<CollapsibleSection title="Differential Diagnosis" subtitle="Immunophenotypic markers" icon={<FlaskConical size={18} />}>
 
 | Entity | CD5 | CD23 | CD200 | FMC7 | CD79b |
 |---|---|---|---|---|---|
@@ -49,18 +50,14 @@ Morphology: small mature-appearing lymphocytes with condensed chromatin. Gumprec
 | **CLL/PL** | + | +/– | + | +/– | dim/+ |
 | **Splenic MZL** | – | – | – | + | bright |
 
-> **Mantle cell lymphoma (MCL)** is the main differential diagnosis of CD5⁺ CLL. It is distinguished by negativity for CD23 and CD200, positivity for FMC7 and cyclin D1, and the t(11;14) translocation.
+**Mantle cell lymphoma (MCL)** — main CD5⁺ differential. Distinguished by CD23⁻, CD200⁻, FMC7⁺, cyclin D1⁺, and t(11;14).
 
----
+</CollapsibleSection>
 
-## Tests NOT indicated in routine workup
+<CollapsibleSection title="Tests NOT indicated in routine workup" subtitle="Avoid unnecessary ordering" icon={<AlertTriangle size={18} />}>
 
-- **Bone marrow biopsy** — not required for diagnosis; reserve for investigation of unexplained cytopenias
-- **CT/MRI/PET-CT** — not indicated in routine initial evaluation; consider in selected cases with suspected transformation (Richter syndrome)
-- **LDH and β2-microglobulin** — useful for prognosis, not for diagnosis
+- **Bone marrow biopsy** — not required for diagnosis; reserve for unexplained cytopenias
+- **CT/MRI/PET-CT** — not indicated in routine initial evaluation; consider only with suspected transformation (Richter syndrome)
+- **LDH and β2-microglobulin** — prognostic value, not diagnostic
 
----
-
-## Reference
-
-Brazilian CLL Group — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

@@ -1,55 +1,48 @@
 import { CriteriaComparison } from "@/components/clinical/criteria-comparison";
+import { BookOpen, TrendingUp, AlertTriangle, Scale } from "lucide-react";
 
-## Por que critérios mais restritivos?
+<CollapsibleSection title="Por que critérios mais restritivos?" subtitle="Filosofia BGCLL vs. iwCLL" defaultOpen={true} icon={<BookOpen size={18} />}>
 
-O **Grupo Brasileiro de LLC da ABHH (BGCLL)** propõe critérios de início de tratamento mais restritivos do que o consenso internacional do iwCLL (International Workshop on CLL).
+O **BGCLL** propõe critérios mais restritivos que o iwCLL com base em evidência da coorte brasileira:
 
-A justificativa é baseada em evidência da própria coorte brasileira: o **tratamento precoce em pacientes sem critérios clínicos objetivos não melhora a sobrevida** — e pode expor o paciente a toxicidades desnecessárias.
+- **Tratamento precoce sem critérios clínicos objetivos não melhora a sobrevida**
+- Pode expor o paciente a toxicidades desnecessárias
+- A abordagem restritiva identifica melhor pacientes de alto risco real
 
----
+</CollapsibleSection>
 
-## Comparação iwCLL × BGCLL
-
-Toque em qualquer linha para ver o racional da diferença.
+<CollapsibleSection title="Comparação iwCLL × BGCLL" subtitle="Toque em qualquer linha para ver o racional" icon={<Scale size={18} />}>
 
 <CriteriaComparison />
 
----
+</CollapsibleSection>
 
-## Evidência da Coorte Brasileira
-
-Os critérios do BGCLL foram validados em uma coorte prospectiva de **2.511 pacientes** acompanhados em centros brasileiros:
+<CollapsibleSection title="Evidência da Coorte Brasileira" subtitle="2.511 pacientes — centros brasileiros" icon={<TrendingUp size={18} />}>
 
 | Critério usado | Pacientes tratados | SG em 5 anos |
 |---|---|---|
 | **Liberal** (iwCLL padrão) | Maior proporção | **85%** |
 | **Restritivo** (BGCLL) | Menor proporção | **68%** |
 
-> O grupo com critérios restritivos apresentou **menor sobrevida global** — não porque o tratamento foi prejudicial, mas porque esses pacientes tinham doença de maior risco clínico real, identificado pelos critérios qualitativos do BGCLL.
+> O grupo restritivo apresentou menor SG — não porque o tratamento foi prejudicial, mas porque esses pacientes tinham **doença de maior risco clínico real**, identificado pelos critérios qualitativos do BGCLL.
 
-A abordagem restritiva **identifica melhor pacientes de alto risco** e evita tratamento em pacientes que podem ser simplesmente observados com segurança.
+</CollapsibleSection>
 
----
+<CollapsibleSection title="Conceitos-Chave" subtitle="Princípios da estratégia watch & wait" icon={<BookOpen size={18} />}>
 
-## Conceitos-Chave
-
-- **Linfocitose isolada não é indicação de tratamento** — mesmo com duplicação rápida, sem critérios clínicos adicionais
+- **Linfocitose isolada** — não é indicação de tratamento, mesmo com duplicação rápida, sem critérios clínicos adicionais
 - **Binet A ou B assintomático** → observação ativa independentemente de marcadores prognósticos
-- **Qualidade sintomática importa mais que limiares quantitativos** — o BGCLL prioriza o impacto funcional sobre o paciente
+- **Qualidade sintomática** importa mais que limiares quantitativos — o BGCLL prioriza o impacto funcional
 - **Reavaliação periódica** a cada 3–6 meses nos estágios iniciais para detectar progressão precocemente
 
----
+</CollapsibleSection>
 
-## Quando Não Tratar
+<CollapsibleSection title="Quando Não Tratar" subtitle="Exemplos práticos — BGCLL vs. iwCLL" icon={<AlertTriangle size={18} />}>
 
-Exemplos de situações que **não** indicam tratamento pelo BGCLL, mesmo quando indicariam pelo iwCLL:
+Situações que **não** indicam tratamento pelo BGCLL, mesmo quando indicariam pelo iwCLL:
 
 - Paciente Binet A com linfócitos 80×10⁹/L, sem sintomas, sem citopenias
 - Duplicação linfocitária em 4 meses sem outros critérios clínicos
 - Esplenomegalia de 7 cm assintomática, sem outros critérios
 
----
-
-## Referência
-
-Grupo Brasileiro de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

@@ -1,7 +1,8 @@
 import { DrugCard } from "@/components/clinical/drug-card";
 import { RampUpTable } from "@/components/clinical/ramp-up-table";
+import { FlaskConical, AlertTriangle, Shield } from "lucide-react";
 
-## Inibidores de BTK (BTKi)
+<CollapsibleSection title="Inibidores de BTK (BTKi)" subtitle="Ibrutinibe · Acalabrutinibe · Zanubrutinibe" defaultOpen={true} icon={<FlaskConical size={18} />}>
 
 <DrugCard
   name="Ibrutinibe"
@@ -46,9 +47,9 @@ import { RampUpTable } from "@/components/clinical/ramp-up-table";
   ]}
 />
 
----
+</CollapsibleSection>
 
-## Inibidor de BCL-2
+<CollapsibleSection title="Inibidor de BCL-2" subtitle="Venetoclax — escalonamento obrigatório" icon={<AlertTriangle size={18} />}>
 
 <DrugCard
   name="Venetoclax"
@@ -65,15 +66,13 @@ import { RampUpTable } from "@/components/clinical/ramp-up-table";
   ]}
 />
 
-### Escalonamento de Venetoclax
-
 O escalonamento em 5 semanas é **obrigatório** para reduzir o risco de SLT. Não deve ser acelerado.
 
 <RampUpTable />
 
----
+</CollapsibleSection>
 
-## Anticorpo Anti-CD20
+<CollapsibleSection title="Anticorpo Anti-CD20" subtitle="Obinutuzumabe · Rituximabe" icon={<Shield size={18} />}>
 
 <DrugCard
   name="Obinutuzumabe"
@@ -103,9 +102,9 @@ O escalonamento em 5 semanas é **obrigatório** para reduzir o risco de SLT. N�
   ]}
 />
 
----
+</CollapsibleSection>
 
-## Alquilante
+<CollapsibleSection title="Alquilante" subtitle="Clorambucil" icon={<FlaskConical size={18} />}>
 
 <DrugCard
   name="Clorambucil"
@@ -120,8 +119,4 @@ O escalonamento em 5 semanas é **obrigatório** para reduzir o risco de SLT. N�
   ]}
 />
 
----
-
-## Referência
-
-Grupo Brasileiro de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

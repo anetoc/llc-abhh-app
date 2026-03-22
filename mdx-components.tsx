@@ -4,6 +4,8 @@ import { DrugCard } from "@/components/clinical/drug-card";
 import { RampUpTable } from "@/components/clinical/ramp-up-table";
 import { CriteriaComparison } from "@/components/clinical/criteria-comparison";
 import { RecommendationCard } from "@/components/clinical/recommendation-card";
+import { CollapsibleSection } from "@/components/clinical/collapsible-section";
+import { KeyFact } from "@/components/clinical/key-fact";
 
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
@@ -13,5 +15,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     RampUpTable,
     CriteriaComparison,
     RecommendationCard,
+    CollapsibleSection,
+    KeyFact,
   };
 }

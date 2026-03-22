@@ -1,13 +1,12 @@
 import { Flowchart } from "@/components/clinical/flowchart";
 import { firstLineFlowchart, furtherLinesFlowchart } from "@/lib/flowchart-data";
+import { AlertTriangle, TrendingUp, FlaskConical, BookOpen } from "lucide-react";
 
-## Indicaciones de Tratamiento
+<CollapsibleSection title="Indicaciones de Tratamiento" subtitle="Criterios BGCLL — más restrictivos que iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
 
-El BGCLL adopta criterios **más restrictivos** que el iwCLL para la indicación de tratamiento. La filosofía central es evitar el tratamiento en pacientes asintomáticos, independientemente de hallazgos de laboratorio aislados.
+**Binet A–B / Rai 0–II asintomáticos → observación activa (watch & wait)**
 
-**Los pacientes en estadios iniciales asintomáticos (Binet A–B / Rai 0–II) no deben tratarse.** La estrategia de observación activa (*watch & wait*) es el estándar.
-
-### Criterios de indicación (debe estar presente al menos uno):
+Al menos **uno** de los siguientes criterios debe estar presente:
 
 - Insuficiencia medular sintomática (anemia o trombocitopenia con impacto clínico)
 - Esplenomegalia sintomática
@@ -15,60 +14,48 @@ El BGCLL adopta criterios **más restrictivos** que el iwCLL para la indicación
 - Citopenias autoinmunes no respondedoras a corticosteroides u otras terapias
 - Síntomas constitucionales: pérdida de peso significativa, fatiga intensa, fiebre, sudoración nocturna
 
-> La linfocitosis progresiva aislada **no es** criterio de tratamiento en el BGCLL.
+> **La linfocitosis progresiva aislada no es criterio de tratamiento** en el BGCLL.
 
----
+</CollapsibleSection>
 
-## Tratamiento de 1ª Línea
-
-El siguiente diagrama de flujo guía la elección terapéutica en función de la presencia de del(17p)/TP53, la aptitud física del paciente y el estado mutacional de IGHV.
+<CollapsibleSection title="Algoritmo de 1ª Línea" subtitle="Basado en del(17p)/TP53, aptitud e IGHV" icon={<TrendingUp size={18} />}>
 
 <Flowchart nodes={firstLineFlowchart} title="Algoritmo de 1ª Línea — BGCLL 2025" />
 
----
+</CollapsibleSection>
 
-## Principales Clases de Agentes
+<CollapsibleSection title="Principales Clases de Agentes" subtitle="BTKi, BCL-2i y quimioinmunoterapia" icon={<FlaskConical size={18} />}>
 
-### Inhibidores de BTK (BTKi)
+**Inhibidores de BTK (BTKi)** — bloquean la vía BCR, impidiendo la supervivencia de los linfocitos LLC
 
-Bloquean la vía de señalización del receptor de célula B (BCR), impidiendo la supervivencia y proliferación de los linfocitos LLC.
-
-- **Ibrutinib** — 1ª generación, covalente; eficaz pero con toxicidad cardiovascular (FA, hipertensión)
+- **Ibrutinib** — 1ª generación, covalente; eficaz, toxicidad cardiovascular (FA, hipertensión)
 - **Acalabrutinib** — 2ª generación, covalente; mejor selectividad, menor toxicidad cardiovascular
-- **Zanubrutinib** — 2ª generación, covalente; alta selectividad para BTK, menos efectos fuera del blanco
+- **Zanubrutinib** — 2ª generación, covalente; alta selectividad BTK, menos efectos fuera del blanco
+- Todos se administran de forma **continua** hasta la progresión o toxicidad
 
-> Todos los BTKi de 1ª generación se administran de forma **continua** hasta la progresión o toxicidad.
+**Venetoclax (BCL-2i)** — restaura la apoptosis en células LLC
 
-### Venetoclax (BCL-2i)
+- Requiere **escalada obligatoria en 5 semanas** (riesgo SLT)
+- **Ven-G** (+ Obinutuzumab): duración fija, 12 ciclos — preferido en aptos y no aptos sin del(17p)
+- **Ven-Ibr** (+ Ibrutinib): duración fija, sin quimioterapia
 
-Inhibe la proteína antiapoptótica BCL-2, restaurando la apoptosis en células LLC. Requiere **escalada de dosis obligatoria** en 5 semanas para reducir el riesgo de síndrome de lisis tumoral (SLT).
+**Quimioinmunoterapia (QIT)** — pacientes seleccionados
 
-Combinaciones aprobadas:
-- **Venetoclax + Obinutuzumab** (Ven-G): régimen de duración fija, 12 ciclos — preferido en pacientes aptos y no aptos sin del(17p)
-- **Venetoclax + Ibrutinib** (Ven-Ibr): régimen de duración fija, sin quimioterapia
+- **FCR**: jóvenes (< 65 años), aptos, IGHV **mutado**, sin del(17p)/TP53
+- **BR**: aptos con IGHV mutado que no toleran FCR
+- **Clorambucil + Obinutuzumab**: no aptos con contraindicación a venetoclax
 
-### Quimioinmunoterapia (QIT)
+</CollapsibleSection>
 
-Reservada para pacientes seleccionados:
-- **FCR** (fludarabina + ciclofosfamida + rituximab): solo en pacientes jóvenes (< 65 años), aptos, con IGHV **mutado** y sin del(17p)/TP53
-- **BR** (bendamustina + rituximab): alternativa en pacientes aptos con IGHV mutado que no toleran FCR
-- **Clorambucil + Obinutuzumab**: opción en pacientes no aptos con contraindicación a venetoclax
-
----
-
-## Líneas Posteriores (Recaída/Refractario)
+<CollapsibleSection title="Líneas Posteriores (Recaída/Refractario)" subtitle="Algoritmo post-primera línea" icon={<BookOpen size={18} />}>
 
 <Flowchart nodes={furtherLinesFlowchart} title="Algoritmo de Líneas Posteriores — BGCLL 2025" />
 
-### Consideraciones especiales en la recaída:
+**Consideraciones especiales en la recaída:**
 
-- **Intervalo corto < 24 meses** tras la 1ª línea = alto riesgo; preferir agente de clase diferente
-- **Fallo a BTKi covalente**: considerar pirtobrutinib (BTKi no covalente) o régimen basado en venetoclax
-- **Fallo a BTKi + BCL-2i**: pirtobrutinib; evaluar alo-TCH o CAR-T en pacientes aptos
-- **Transformación de Richter**: régimen intensivo (R-CHOP o similar) + evaluación para TCH/CAR-T
+- **Intervalo < 24 meses** tras la 1ª línea → alto riesgo; preferir agente de clase diferente
+- **Fallo a BTKi covalente** → pirtobrutinib (BTKi no covalente) o régimen basado en venetoclax
+- **Fallo a BTKi + BCL-2i** → pirtobrutinib; evaluar alo-TCH o CAR-T en pacientes aptos
+- **Transformación de Richter** → R-CHOP o similar + evaluación para TCH/CAR-T
 
----
-
-## Referencia
-
-Grupo Brasileño de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

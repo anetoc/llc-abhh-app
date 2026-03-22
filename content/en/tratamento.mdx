@@ -1,13 +1,12 @@
 import { Flowchart } from "@/components/clinical/flowchart";
 import { firstLineFlowchart, furtherLinesFlowchart } from "@/lib/flowchart-data";
+import { AlertTriangle, TrendingUp, FlaskConical, BookOpen } from "lucide-react";
 
-## Treatment Indications
+<CollapsibleSection title="Treatment Indications" subtitle="BGCLL criteria — more restrictive than iwCLL" defaultOpen={true} icon={<AlertTriangle size={18} />}>
 
-The BGCLL adopts **more restrictive** criteria than the iwCLL for treatment indication. The central philosophy is to avoid treatment in asymptomatic patients, regardless of isolated laboratory findings.
+**Binet A–B / Rai 0–II asymptomatic → active observation (watch & wait)**
 
-**Patients in early asymptomatic stages (Binet A–B / Rai 0–II) should not be treated.** Active observation (*watch & wait*) is the standard approach.
-
-### Indications for treatment (at least one must be present):
+At least **one** of the following criteria must be present:
 
 - Symptomatic bone marrow failure (anemia or thrombocytopenia with clinical impact)
 - Symptomatic splenomegaly
@@ -15,60 +14,48 @@ The BGCLL adopts **more restrictive** criteria than the iwCLL for treatment indi
 - Autoimmune cytopenias unresponsive to corticosteroids or other therapies
 - Constitutional symptoms: significant weight loss, severe fatigue, fever, night sweats
 
-> Progressive lymphocytosis alone is **not** a treatment criterion in the BGCLL.
+> **Progressive lymphocytosis alone is not a treatment criterion** in the BGCLL.
 
----
+</CollapsibleSection>
 
-## First-Line Treatment
-
-The flowchart below guides therapeutic choice based on the presence of del(17p)/TP53, patient fitness, and IGHV mutational status.
+<CollapsibleSection title="First-Line Algorithm" subtitle="Based on del(17p)/TP53, fitness, and IGHV" icon={<TrendingUp size={18} />}>
 
 <Flowchart nodes={firstLineFlowchart} title="First-Line Algorithm — BGCLL 2025" />
 
----
+</CollapsibleSection>
 
-## Main Drug Classes
+<CollapsibleSection title="Main Drug Classes" subtitle="BTKi, BCL-2i, and chemoimmunotherapy" icon={<FlaskConical size={18} />}>
 
-### BTK Inhibitors (BTKi)
+**BTK Inhibitors (BTKi)** — block BCR signaling, preventing CLL lymphocyte survival
 
-Block the B-cell receptor (BCR) signaling pathway, preventing survival and proliferation of CLL lymphocytes.
-
-- **Ibrutinib** — 1st generation, covalent; effective but with cardiovascular toxicity (AF, hypertension)
+- **Ibrutinib** — 1st generation, covalent; effective, cardiovascular toxicity (AF, hypertension)
 - **Acalabrutinib** — 2nd generation, covalent; better selectivity, less cardiovascular toxicity
 - **Zanubrutinib** — 2nd generation, covalent; high BTK selectivity, fewer off-targets
+- All administered **continuously** until progression or toxicity
 
-> All 1st-generation BTKi are administered **continuously** until progression or toxicity.
+**Venetoclax (BCL-2i)** — restores apoptosis in CLL cells
 
-### Venetoclax (BCL-2i)
+- Requires **mandatory ramp-up over 5 weeks** (TLS risk)
+- **Ven-G** (+ Obinutuzumab): fixed duration, 12 cycles — preferred in fit and unfit without del(17p)
+- **Ven-Ibr** (+ Ibrutinib): fixed duration, chemotherapy-free
 
-Inhibits the anti-apoptotic BCL-2 protein, restoring apoptosis in CLL cells. Requires **mandatory dose ramp-up** over 5 weeks to reduce the risk of tumor lysis syndrome (TLS).
+**Chemoimmunotherapy (CIT)** — selected patients only
 
-Approved combinations:
-- **Venetoclax + Obinutuzumab** (Ven-G): fixed-duration regimen, 12 cycles — preferred in fit and unfit patients without del(17p)
-- **Venetoclax + Ibrutinib** (Ven-Ibr): fixed-duration regimen, chemotherapy-free
+- **FCR**: young patients (< 65 years), fit, **mutated** IGHV, no del(17p)/TP53
+- **BR**: fit with mutated IGHV who cannot tolerate FCR
+- **Chlorambucil + Obinutuzumab**: unfit with contraindication to venetoclax
 
-### Chemoimmunotherapy (CIT)
+</CollapsibleSection>
 
-Reserved for selected patients:
-- **FCR** (fludarabine + cyclophosphamide + rituximab): only in young patients (< 65 years), fit, with **mutated** IGHV and without del(17p)/TP53
-- **BR** (bendamustine + rituximab): alternative in fit patients with mutated IGHV who cannot tolerate FCR
-- **Chlorambucil + Obinutuzumab**: option in unfit patients with contraindication to venetoclax
-
----
-
-## Subsequent Lines (Relapsed/Refractory)
+<CollapsibleSection title="Subsequent Lines (Relapsed/Refractory)" subtitle="Post-first-line algorithm" icon={<BookOpen size={18} />}>
 
 <Flowchart nodes={furtherLinesFlowchart} title="Subsequent Lines Algorithm — BGCLL 2025" />
 
-### Special considerations at relapse:
+**Special considerations at relapse:**
 
-- **Short interval < 24 months** after 1st line = high risk; prefer agent from a different class
-- **Failure of covalent BTKi**: consider pirtobrutinib (non-covalent BTKi) or venetoclax-based regimen
-- **Failure of BTKi + BCL-2i**: pirtobrutinib; evaluate allo-SCT or CAR-T in fit patients
-- **Richter transformation**: intensive regimen (R-CHOP or similar) + evaluation for SCT/CAR-T
+- **Interval < 24 months** after 1st line → high risk; prefer agent from a different class
+- **Failure of covalent BTKi** → pirtobrutinib (non-covalent BTKi) or venetoclax-based regimen
+- **Failure of BTKi + BCL-2i** → pirtobrutinib; evaluate allo-SCT or CAR-T in fit patients
+- **Richter transformation** → R-CHOP or similar + evaluation for SCT/CAR-T
 
----
-
-## Reference
-
-Brazilian CLL Group — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>

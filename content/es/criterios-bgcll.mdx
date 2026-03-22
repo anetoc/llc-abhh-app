@@ -1,55 +1,48 @@
 import { CriteriaComparison } from "@/components/clinical/criteria-comparison";
+import { BookOpen, TrendingUp, AlertTriangle, Scale } from "lucide-react";
 
-## ¿Por qué criterios más restrictivos?
+<CollapsibleSection title="¿Por qué criterios más restrictivos?" subtitle="Filosofía BGCLL vs. iwCLL" defaultOpen={true} icon={<BookOpen size={18} />}>
 
-El **Grupo Brasileño de LLC de la ABHH (BGCLL)** propone criterios de inicio de tratamiento más restrictivos que el consenso internacional del iwCLL (International Workshop on CLL).
+El **BGCLL** propone criterios más restrictivos que el iwCLL basándose en evidencia de la cohorte brasileña:
 
-La justificación se basa en evidencia de la propia cohorte brasileña: el **tratamiento precoz en pacientes sin criterios clínicos objetivos no mejora la supervivencia** — y puede exponer al paciente a toxicidades innecesarias.
+- **El tratamiento precoz sin criterios clínicos objetivos no mejora la supervivencia**
+- Puede exponer al paciente a toxicidades innecesarias
+- El enfoque restrictivo identifica mejor a los pacientes de alto riesgo real
 
----
+</CollapsibleSection>
 
-## Comparación iwCLL × BGCLL
-
-Toque cualquier fila para ver el fundamento de la diferencia.
+<CollapsibleSection title="Comparación iwCLL × BGCLL" subtitle="Toque cualquier fila para ver el fundamento" icon={<Scale size={18} />}>
 
 <CriteriaComparison />
 
----
+</CollapsibleSection>
 
-## Evidencia de la Cohorte Brasileña
-
-Los criterios del BGCLL fueron validados en una cohorte prospectiva de **2.511 pacientes** seguidos en centros brasileños:
+<CollapsibleSection title="Evidencia de la Cohorte Brasileña" subtitle="2.511 pacientes — centros brasileños" icon={<TrendingUp size={18} />}>
 
 | Criterio utilizado | Pacientes tratados | SG a 5 años |
 |---|---|---|
 | **Liberal** (iwCLL estándar) | Mayor proporción | **85%** |
 | **Restrictivo** (BGCLL) | Menor proporción | **68%** |
 
-> El grupo con criterios restrictivos presentó **menor supervivencia global** — no porque el tratamiento fuera perjudicial, sino porque esos pacientes tenían enfermedad de mayor riesgo clínico real, identificado por los criterios cualitativos del BGCLL.
+> El grupo restrictivo presentó menor SG — no porque el tratamiento fuera perjudicial, sino porque esos pacientes tenían **enfermedad de mayor riesgo clínico real**, identificado por los criterios cualitativos del BGCLL.
 
-El enfoque restrictivo **identifica mejor a los pacientes de alto riesgo** y evita el tratamiento en pacientes que pueden ser simplemente observados con seguridad.
+</CollapsibleSection>
 
----
+<CollapsibleSection title="Conceptos Clave" subtitle="Principios de la estrategia watch & wait" icon={<BookOpen size={18} />}>
 
-## Conceptos Clave
-
-- **La linfocitosis aislada no es indicación de tratamiento** — incluso con duplicación rápida, sin criterios clínicos adicionales
+- **Linfocitosis aislada** — no es indicación de tratamiento, incluso con duplicación rápida, sin criterios clínicos adicionales
 - **Binet A o B asintomático** → observación activa independientemente de los marcadores pronósticos
-- **La calidad sintomática importa más que los umbrales cuantitativos** — el BGCLL prioriza el impacto funcional sobre el paciente
+- **La calidad sintomática** importa más que los umbrales cuantitativos — el BGCLL prioriza el impacto funcional
 - **Reevaluación periódica** cada 3–6 meses en los estadios iniciales para detectar la progresión precozmente
 
----
+</CollapsibleSection>
 
-## Cuándo No Tratar
+<CollapsibleSection title="Cuándo No Tratar" subtitle="Ejemplos prácticos — BGCLL vs. iwCLL" icon={<AlertTriangle size={18} />}>
 
-Ejemplos de situaciones que **no** indican tratamiento según el BGCLL, aunque lo indicarían según el iwCLL:
+Situaciones que **no** indican tratamiento según el BGCLL, aunque lo indicarían según el iwCLL:
 
 - Paciente Binet A con linfocitos 80×10⁹/L, sin síntomas, sin citopenias
 - Duplicación linfocitaria en 4 meses sin otros criterios clínicos
 - Esplenomegalia de 7 cm asintomática, sin otros criterios
 
----
-
-## Referencia
-
-Grupo Brasileño de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
+</CollapsibleSection>
