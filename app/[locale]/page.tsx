@@ -45,8 +45,8 @@ export default async function HomePage({
           {t("chaptersLabel")}
         </p>
         <div className="flex flex-col gap-2">
-          {chapters.map((ch) => (
-            <ChapterCard key={ch.number} chapter={ch} />
+          {chapters.map((ch, i) => (
+            <ChapterCard key={ch.number} chapter={ch} index={i} />
           ))}
         </div>
       </div>

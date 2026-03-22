@@ -50,7 +50,13 @@ export function CollapsibleSection({
           open ? "max-h-[2000px] opacity-100 mt-2" : "max-h-0 opacity-0"
         }`}
       >
-        <div className="px-4 pb-3 text-body text-gray-700 dark:text-gray-300 space-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1.5 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:space-y-1.5 [&_li]:text-[12px] [&_li]:leading-relaxed [&_strong]:text-gray-900 [&_strong]:dark:text-gray-100">
+        <div
+          style={{
+            transform: open ? "scale(1)" : "scale(0.98)",
+            transition: "transform 200ms ease-out",
+          }}
+          className="px-4 pb-3 text-body text-gray-700 dark:text-gray-300 space-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1.5 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:space-y-1.5 [&_li]:text-[12px] [&_li]:leading-relaxed [&_strong]:text-gray-900 [&_strong]:dark:text-gray-100"
+        >
           {children}
         </div>
       </div>

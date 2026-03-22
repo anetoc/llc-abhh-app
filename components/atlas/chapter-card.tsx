@@ -13,7 +13,7 @@ const colorMap: Record<string, { bg: string; text: string }> = {
   bgcll: { bg: "bg-chapter-bgcll-light dark:bg-[rgba(124,58,237,0.2)]", text: "text-chapter-bgcll-text dark:text-[#9966ee]" },
 };
 
-export function ChapterCard({ chapter }: { chapter: ChapterMeta }) {
+export function ChapterCard({ chapter, index = 0 }: { chapter: ChapterMeta; index?: number }) {
   const locale = useLocale();
   const t = useTranslations("chapters");
   const colors = colorMap[chapter.colorKey];
@@ -21,7 +21,8 @@ export function ChapterCard({ chapter }: { chapter: ChapterMeta }) {
   return (
     <Link
       href={`/${locale}/${chapter.route}`}
-      className="flex items-center gap-3 p-3.5 bg-white dark:bg-[#151829] dark:border dark:border-[#1e2240] rounded-card shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-[0.98] transition-transform"
+      style={{ animationDelay: `${index * 80}ms` }}
+      className="animate-fade-up flex items-center gap-3 p-3.5 bg-white dark:bg-[#151829] dark:border dark:border-[#1e2240] rounded-card shadow-[0_1px_4px_rgba(0,0,0,0.04)] active:scale-[0.98] transition-transform"
     >
       <div className={`w-9 h-9 rounded-[10px] flex items-center justify-center font-extrabold text-sm ${colors.bg} ${colors.text}`}>
         {chapter.number}
