@@ -6,6 +6,9 @@ import { setRequestLocale } from "next-intl/server";
 import { locales, type Locale } from "@/i18n/config";
 import { notFound } from "next/navigation";
 import { ThemeProvider } from "@/components/layout/theme-provider";
+import { TabBar } from "@/components/layout/tab-bar";
+import { LocaleSwitcher } from "@/components/layout/locale-switcher";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
 import "../globals.css";
 
 const montserrat = Montserrat({
@@ -41,7 +44,19 @@ export default async function LocaleLayout({
       <body className="font-sans bg-abhh-cream dark:bg-abhh-dark text-gray-900 dark:text-gray-100 antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <ThemeProvider>
-            {children}
+            {/* Sticky header with locale switcher and theme toggle */}
+            <header className="sticky top-0 z-40 flex items-center justify-between px-4 py-2 bg-abhh-cream/80 dark:bg-abhh-dark/80 backdrop-blur-sm border-b border-gray-200/50 dark:border-gray-800/50">
+              <LocaleSwitcher />
+              <ThemeToggle />
+            </header>
+
+            {/* Main content with padding-bottom to clear the fixed TabBar */}
+            <div className="pb-[calc(56px+env(safe-area-inset-bottom))]">
+              {children}
+            </div>
+
+            {/* Fixed bottom tab bar */}
+            <TabBar />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

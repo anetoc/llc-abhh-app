@@ -23,6 +23,9 @@
     "cllIpi": "CLL-IPI",
     "venetoclax": "Venetoclax Ramp-up"
   },
+  "home": {
+    "chaptersLabel": "Capítulos"
+  },
   "common": {
     "back": "Volver",
     "yes": "Sí",
