@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ChevronDown } from "lucide-react";
 
 export type DrugCardProps = {
   name: string;
@@ -78,9 +79,10 @@ export function DrugCard({
             {dose} · {route}
           </p>
         </div>
-        <span className="text-gray-300 dark:text-gray-600 text-base mt-0.5 flex-shrink-0">
-          {expanded ? "▲" : "▼"}
-        </span>
+        <ChevronDown
+          size={16}
+          className={`text-gray-300 dark:text-gray-600 mt-0.5 flex-shrink-0 transition-transform duration-300 ${expanded ? "rotate-180" : ""}`}
+        />
       </button>
 
       {/* Expanded monitoring notes */}

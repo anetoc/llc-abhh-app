@@ -22,9 +22,9 @@ function FlowchartTree({
 
       {node.children && node.children.length > 0 && (
         <div className="w-full mt-1">
-          {/* Vertical connector from node to branches */}
+          {/* Animated vertical connector */}
           <div className="flex justify-center">
-            <div className="w-px h-4 bg-gray-300 dark:bg-gray-600" />
+            <div className="w-px h-5 bg-gradient-to-b from-gray-300 to-gray-200 dark:from-gray-600 dark:to-gray-700 flow-connector" />
           </div>
 
           {/* Branch container */}
@@ -37,17 +37,22 @@ function FlowchartTree({
           >
             {node.children.map((branch, idx) => (
               <div key={idx} className="flex flex-col items-center w-full">
-                {/* Condition label */}
-                <div className="flex items-center gap-1.5 mb-1 px-2">
-                  <div className="h-px flex-1 bg-gray-200 dark:bg-gray-700 min-w-[12px]" />
-                  <span className="text-[9px] font-semibold text-gray-500 dark:text-gray-400 text-center leading-tight max-w-[180px]">
+                {/* Condition label as colored pill */}
+                <div className="flex items-center gap-2 mb-1.5 px-2 w-full">
+                  <div className="h-px flex-1 bg-gradient-to-r from-transparent via-gray-200 to-transparent dark:via-gray-700 min-w-[12px]" />
+                  <span className="text-[8px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 text-center leading-tight max-w-[200px] px-2.5 py-1 rounded-full bg-gray-100/80 dark:bg-gray-800/60 backdrop-blur-sm border border-gray-200/50 dark:border-gray-700/50">
                     {branch.condition}
                   </span>
-                  <div className="h-px flex-1 bg-gray-200 dark:bg-gray-700 min-w-[12px]" />
+                  <div className="h-px flex-1 bg-gradient-to-r from-transparent via-gray-200 to-transparent dark:via-gray-700 min-w-[12px]" />
                 </div>
 
-                {/* Branch nodes — recursive */}
-                <div className="flex flex-col items-center w-full gap-1">
+                {/* Connector dot */}
+                <div className="flex justify-center mb-1">
+                  <div className="w-1.5 h-1.5 rounded-full bg-gray-300 dark:bg-gray-600 flow-connector" />
+                </div>
+
+                {/* Branch nodes */}
+                <div className="flex flex-col items-center w-full gap-1.5">
                   {branch.nodes.map((childNode) => (
                     <FlowchartTree
                       key={childNode.id}
@@ -73,7 +78,7 @@ export function Flowchart({ nodes, title }: FlowchartProps) {
           {title}
         </p>
       )}
-      <div className="flex flex-col gap-1">
+      <div className="flex flex-col gap-1.5">
         {nodes.map((node) => (
           <FlowchartTree key={node.id} node={node} depth={0} />
         ))}

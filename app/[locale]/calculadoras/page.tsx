@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 export default async function CalculadoresPage({
@@ -38,7 +39,7 @@ export default async function CalculadoresPage({
               Score 0–10 · {t("survival")}
             </p>
           </div>
-          <span className="text-gray-300 dark:text-gray-600 text-lg">›</span>
+          <ChevronRight size={16} className="text-gray-300 dark:text-gray-600 flex-shrink-0" />
         </Link>
       </div>
     </main>

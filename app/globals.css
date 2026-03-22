@@ -1,3 +1,62 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-xl;
+  }
+  .glass-border {
+    @apply border border-white/20 dark:border-white/5;
+  }
+  .glass-card {
+    @apply bg-white/80 dark:bg-[#151829]/80 backdrop-blur-lg border border-white/30 dark:border-white/5;
+  }
+}
+
+@layer base {
+  /* Smooth transitions globally */
+  * {
+    @apply transition-colors duration-200;
+  }
+
+  /* Phone frame shadow on desktop */
+  .phone-frame {
+    box-shadow:
+      -1px 0 0 0 rgba(0, 0, 0, 0.04),
+      1px 0 0 0 rgba(0, 0, 0, 0.04),
+      -4px 0 16px -4px rgba(0, 0, 0, 0.08),
+      4px 0 16px -4px rgba(0, 0, 0, 0.08);
+  }
+
+  .dark .phone-frame {
+    box-shadow:
+      -1px 0 0 0 rgba(255, 255, 255, 0.03),
+      1px 0 0 0 rgba(255, 255, 255, 0.03),
+      -4px 0 16px -4px rgba(0, 0, 0, 0.3),
+      4px 0 16px -4px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Flowchart connector animation */
+  @keyframes flow-pulse {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+  }
+
+  .flow-connector {
+    animation: flow-pulse 2.5s ease-in-out infinite;
+  }
+
+  /* Smooth expand/collapse */
+  .expand-enter {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, opacity 0.2s ease-out;
+  }
+
+  .expand-enter-active {
+    max-height: 500px;
+    opacity: 1;
+  }
+}

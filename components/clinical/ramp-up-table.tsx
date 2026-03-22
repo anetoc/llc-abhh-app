@@ -1,5 +1,7 @@
 "use client";
 
+import { AlertTriangle } from "lucide-react";
+
 const RAMP_UP_STEPS = [
   { week: "Semana 1", dose: 20, maxDose: 400, tlsRisk: "Alto" },
   { week: "Semana 2", dose: 50, maxDose: 400, tlsRisk: "Alto" },
@@ -78,9 +80,7 @@ export function RampUpTable() {
       {/* TLS Warning */}
       <div className="mt-3 rounded-xl bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-700/50 px-4 py-3">
         <div className="flex items-start gap-2">
-          <span className="text-red-600 dark:text-red-400 font-black text-sm flex-shrink-0 mt-0.5">
-            ⚠
-          </span>
+          <AlertTriangle size={14} className="text-red-600 dark:text-red-400 flex-shrink-0 mt-0.5" strokeWidth={2.5} />
           <div>
             <p className="text-[10px] font-bold text-red-700 dark:text-red-300 uppercase tracking-wide">
               Risco de Síndrome de Lise Tumoral (SLT)

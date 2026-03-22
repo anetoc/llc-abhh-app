@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ChevronDown } from "lucide-react";
 
 type CriteriaRow = {
   criteria: string;
@@ -126,9 +127,10 @@ export function CriteriaComparison() {
                       {row.criteria}
                     </span>
                     {hasRationale && (
-                      <span className="text-gray-300 dark:text-gray-600 text-[9px] ml-auto flex-shrink-0">
-                        {isExpanded ? "▲" : "▼"}
-                      </span>
+                      <ChevronDown
+                        size={10}
+                        className={`text-gray-300 dark:text-gray-600 ml-auto flex-shrink-0 transition-transform duration-300 ${isExpanded ? "rotate-180" : ""}`}
+                      />
                     )}
                   </div>
 

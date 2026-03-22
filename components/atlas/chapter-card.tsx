@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
+import { ChevronRight } from "lucide-react";
 import type { ChapterMeta } from "@/lib/chapters";
 
 const colorMap: Record<string, { bg: string; text: string }> = {
@@ -33,7 +34,7 @@ export function ChapterCard({ chapter }: { chapter: ChapterMeta }) {
           {t(`${chapter.colorKey}.description`)}
         </p>
       </div>
-      <span className="text-gray-300 dark:text-gray-600 text-lg">›</span>
+      <ChevronRight size={16} className="text-gray-300 dark:text-gray-600 flex-shrink-0" />
     </Link>
   );
 }
