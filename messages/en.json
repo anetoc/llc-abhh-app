@@ -19,12 +19,61 @@
     "bgcll": { "title": "BGCLL Criteria", "description": "Brazilian restrictive approach" }
   },
   "quickAccess": {
-    "flowchart": "1st Line Flowchart",
+    "flowchart": "Treatment Decision",
     "cllIpi": "CLL-IPI",
     "venetoclax": "Venetoclax Ramp-up"
   },
+  "wizard": {
+    "title": "Treatment Decision",
+    "subtitle": "Step-by-step guide",
+    "step": "Step",
+    "of": "of",
+    "back": "Back",
+    "restart": "Restart",
+    "result": "Recommendation",
+    "basedOn": "Based on",
+    "seeFlowchart": "See full flowchart",
+    "questions": {
+      "line": "Which treatment line?",
+      "symptomatic": "Is the patient symptomatic?",
+      "tp53": "del(17p) and/or TP53 mutation?",
+      "fitness": "Patient performance status?",
+      "ighv": "IGHV mutational status?",
+      "relapseSymptomatic": "Asymptomatic or symptomatic relapse?"
+    },
+    "options": {
+      "firstLine": "1st Line",
+      "relapse": "Relapse / Refractory",
+      "yes": "Yes",
+      "no": "No",
+      "notAssessed": "Not assessed",
+      "fit": "Go-go / Fit",
+      "unfit": "Slow-go / Unfit",
+      "mutated": "Mutated",
+      "unmutated": "Unmutated",
+      "asymptomaticRelapse": "Asymptomatic",
+      "symptomaticRelapse": "Symptomatic"
+    },
+    "results": {
+      "observation": "Observation (Watch & Wait)",
+      "observationDetail": "Clinical reassessment every 3 months in the first year, then every 6–12 months.",
+      "preferred": "Preferred Treatments",
+      "alternative": "Alternatives",
+      "consider": "Consider"
+    }
+  },
   "home": {
-    "chaptersLabel": "Chapters"
+    "chaptersLabel": "Chapters",
+    "quickRefCard": "Quick Ref — TLS, doses, interactions",
+    "quickRefSub": "Urgent situations and emergency management"
+  },
+  "quickRef": {
+    "title": "Quick Reference",
+    "subtitle": "Urgent situations — immediate lookup",
+    "tls": "Tumor Lysis Syndrome",
+    "adverseEvents": "Adverse Events — BTKi",
+    "interactions": "Drug Interactions",
+    "preSurgery": "Pre-Surgical Suspension"
   },
   "common": {
     "back": "Back",

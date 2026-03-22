@@ -19,12 +19,61 @@
     "bgcll": { "title": "Criterios BGCLL", "description": "Enfoque restrictivo brasileño" }
   },
   "quickAccess": {
-    "flowchart": "Flujograma 1ª Línea",
+    "flowchart": "Decisión Terapéutica",
     "cllIpi": "CLL-IPI",
     "venetoclax": "Venetoclax Ramp-up"
   },
+  "wizard": {
+    "title": "Decisión Terapéutica",
+    "subtitle": "Guía paso a paso",
+    "step": "Paso",
+    "of": "de",
+    "back": "Volver",
+    "restart": "Reiniciar",
+    "result": "Recomendación",
+    "basedOn": "Basado en",
+    "seeFlowchart": "Ver flujograma completo",
+    "questions": {
+      "line": "¿Qué línea de tratamiento?",
+      "symptomatic": "¿Paciente sintomático?",
+      "tp53": "¿del(17p) y/o mutación TP53?",
+      "fitness": "¿Estado funcional del paciente?",
+      "ighv": "¿Estado mutacional IGHV?",
+      "relapseSymptomatic": "¿Recaída asintomática o sintomática?"
+    },
+    "options": {
+      "firstLine": "1ª Línea",
+      "relapse": "Recaída / Refractario",
+      "yes": "Sí",
+      "no": "No",
+      "notAssessed": "No evaluado",
+      "fit": "Go-go / Fit",
+      "unfit": "Slow-go / Unfit",
+      "mutated": "Mutado",
+      "unmutated": "No mutado",
+      "asymptomaticRelapse": "Asintomática",
+      "symptomaticRelapse": "Sintomática"
+    },
+    "results": {
+      "observation": "Observación (Watch & Wait)",
+      "observationDetail": "Reevaluación clínica cada 3 meses en el primer año, luego cada 6–12 meses.",
+      "preferred": "Tratamientos Preferidos",
+      "alternative": "Alternativas",
+      "consider": "Considerar"
+    }
+  },
   "home": {
-    "chaptersLabel": "Capítulos"
+    "chaptersLabel": "Capítulos",
+    "quickRefCard": "Ref. Rápida — TLS, dosis, interacciones",
+    "quickRefSub": "Situaciones urgentes y manejo de emergencia"
+  },
+  "quickRef": {
+    "title": "Referencia Rápida",
+    "subtitle": "Situaciones urgentes — consulta inmediata",
+    "tls": "Síndrome de Lisis Tumoral",
+    "adverseEvents": "Eventos Adversos — BTKi",
+    "interactions": "Interacciones Medicamentosas",
+    "preSurgery": "Suspensión Prequirúrgica"
   },
   "common": {
     "back": "Volver",

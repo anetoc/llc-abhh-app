@@ -19,12 +19,61 @@
     "bgcll": { "title": "Critérios BGCLL", "description": "Abordagem restritiva brasileira" }
   },
   "quickAccess": {
-    "flowchart": "Fluxograma 1ª Linha",
+    "flowchart": "Decisão Terapêutica",
     "cllIpi": "CLL-IPI",
     "venetoclax": "Venetoclax Ramp-up"
   },
+  "wizard": {
+    "title": "Decisão Terapêutica",
+    "subtitle": "Guia passo a passo",
+    "step": "Passo",
+    "of": "de",
+    "back": "Voltar",
+    "restart": "Recomeçar",
+    "result": "Recomendação",
+    "basedOn": "Baseado em",
+    "seeFlowchart": "Ver fluxograma completo",
+    "questions": {
+      "line": "Qual linha de tratamento?",
+      "symptomatic": "Paciente sintomático?",
+      "tp53": "del(17p) e/ou mutação TP53?",
+      "fitness": "Performance status do paciente?",
+      "ighv": "Status mutacional IGHV?",
+      "relapseSymptomatic": "Recaída assintomática ou sintomática?"
+    },
+    "options": {
+      "firstLine": "1ª Linha",
+      "relapse": "Recaída / Refratário",
+      "yes": "Sim",
+      "no": "Não",
+      "notAssessed": "Não avaliado",
+      "fit": "Go-go / Fit",
+      "unfit": "Slow-go / Unfit",
+      "mutated": "Mutado",
+      "unmutated": "Não mutado",
+      "asymptomaticRelapse": "Assintomática",
+      "symptomaticRelapse": "Sintomática"
+    },
+    "results": {
+      "observation": "Observação (Watch & Wait)",
+      "observationDetail": "Reavaliação clínica a cada 3 meses no primeiro ano, depois a cada 6–12 meses.",
+      "preferred": "Tratamentos Preferidos",
+      "alternative": "Alternativas",
+      "consider": "Considerar"
+    }
+  },
   "home": {
-    "chaptersLabel": "Capítulos"
+    "chaptersLabel": "Capítulos",
+    "quickRefCard": "Ref. Rápida — TLS, doses, interações",
+    "quickRefSub": "Situações urgentes e manejo de emergência"
+  },
+  "quickRef": {
+    "title": "Referência Rápida",
+    "subtitle": "Situações urgentes — consulta imediata",
+    "tls": "Síndrome de Lise Tumoral",
+    "adverseEvents": "Eventos Adversos — BTKi",
+    "interactions": "Interações Medicamentosas",
+    "preSurgery": "Suspensão Pré-Cirúrgica"
   },
   "common": {
     "back": "Voltar",

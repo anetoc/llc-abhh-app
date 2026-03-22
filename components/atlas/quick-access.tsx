@@ -12,7 +12,7 @@ export function QuickAccess() {
   const items: { label: string; href: string; icon: LucideIcon; color: string; bgColor: string }[] = [
     {
       label: t("flowchart"),
-      href: `/${locale}/tratamento`,
+      href: `/${locale}/wizard`,
       icon: GitBranch,
       color: "text-emerald-600 dark:text-emerald-400",
       bgColor: "bg-emerald-100 dark:bg-emerald-900/30",
