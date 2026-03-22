@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChapterLayout } from "@/components/atlas/chapter-layout";
+import CriteriosBgcllPT from "@/content/pt/criterios-bgcll.mdx";
 
 export default async function CriteriosBgcllPage({
   params,
@@ -12,7 +13,7 @@ export default async function CriteriosBgcllPage({
 
   return (
     <ChapterLayout backHref={`/${locale}`} title={t("bgcll.title")}>
-      <p className="text-gray-500 text-sm italic">Conteúdo em desenvolvimento...</p>
+      <CriteriosBgcllPT />
     </ChapterLayout>
   );
 }

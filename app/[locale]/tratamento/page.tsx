@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChapterLayout } from "@/components/atlas/chapter-layout";
+import TratamentoPT from "@/content/pt/tratamento.mdx";
 
 export default async function TratamentoPage({
   params,
@@ -12,7 +13,7 @@ export default async function TratamentoPage({
 
   return (
     <ChapterLayout backHref={`/${locale}`} title={t("treatment.title")}>
-      <p className="text-gray-500 text-sm italic">Conteúdo em desenvolvimento...</p>
+      <TratamentoPT />
     </ChapterLayout>
   );
 }

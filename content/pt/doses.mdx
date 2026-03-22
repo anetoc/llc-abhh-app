@@ -1,0 +1,127 @@
+import { DrugCard } from "@/components/clinical/drug-card";
+import { RampUpTable } from "@/components/clinical/ramp-up-table";
+
+## Inibidores de BTK (BTKi)
+
+<DrugCard
+  name="Ibrutinibe"
+  className="BTKi"
+  dose="420 mg/dia"
+  route="VO contínuo"
+  monitoring={[
+    "Fibrilação atrial — ECG basal e periódico; considerar suspensão em FA sintomática de alto grau",
+    "Hipertensão arterial — monitorar PA a cada consulta; iniciar anti-hipertensivo se necessário",
+    "Sangramento — evitar anticoagulantes e AINEs; suspender 3–7 dias antes de cirurgias",
+    "Infecções oportunistas — considerar profilaxia para Pneumocystis e HSV em pacientes de alto risco",
+    "Rash cutâneo — geralmente leve; avaliar suspensão se grau ≥3",
+    "Diarreia — manejo sintomático; raramente requer suspensão",
+  ]}
+/>
+
+<DrugCard
+  name="Acalabrutinibe"
+  className="BTKi"
+  dose="100 mg 2×/dia"
+  route="VO contínuo (a cada 12h)"
+  monitoring={[
+    "Cefaleia — efeito de classe, mais frequente nas primeiras semanas; melhora espontânea",
+    "Neutropenia — hemograma a cada 4 semanas no 1º ano; redução de dose se grau ≥3",
+    "Fibrilação atrial — menor incidência que ibrutinibe; monitorar ECG periodicamente",
+    "Infecções de trato respiratório superior — frequentes; não requerem suspensão em casos leves",
+    "Evitar antiácidos (bloqueadores H2 ou IBPs) 2h antes ou 2h após a dose — reduzem absorção",
+  ]}
+/>
+
+<DrugCard
+  name="Zanubrutinibe"
+  className="BTKi"
+  dose="160 mg 2×/dia"
+  route="VO contínuo (a cada 12h)"
+  monitoring={[
+    "Neutropenia — monitorar hemograma; mais frequente que com acalabrutinibe",
+    "Infecções — vigilância para bacterianas e oportunistas",
+    "Fibrilação atrial — menor incidência que ibrutinibe de 1ª geração",
+    "Hemorragia — mesma precaução dos demais BTKi; suspender perioperatório",
+    "Rash — avaliar grau; suspensão em toxicidade ≥3",
+  ]}
+/>
+
+---
+
+## Inibidor de BCL-2
+
+<DrugCard
+  name="Venetoclax"
+  className="BCL-2i"
+  dose="400 mg/dia (dose alvo)"
+  route="VO com alimento rico em gordura"
+  monitoring={[
+    "Síndrome de lise tumoral (SLT) — risco principal; ver tabela de escalonamento abaixo",
+    "Neutropenia — efeito dose-dependente; ajuste de dose ou uso de G-CSF se grau ≥3",
+    "Anemia e trombocitopenia — monitorar hemograma semanalmente nas primeiras 4 semanas",
+    "Infecções — maior risco com neutropenia; profilaxia oportunista em pacientes de alto risco",
+    "Interações medicamentosas — CYP3A4: azólicos, claritromicina aumentam nível plasmático; ajustar dose",
+    "Evitar grapefruit e suplementos com St. John's Wort",
+  ]}
+/>
+
+### Escalonamento de Venetoclax
+
+O escalonamento em 5 semanas é **obrigatório** para reduzir o risco de SLT. Não deve ser acelerado.
+
+<RampUpTable />
+
+---
+
+## Anticorpo Anti-CD20
+
+<DrugCard
+  name="Obinutuzumabe"
+  className="Anti-CD20"
+  dose="Ciclo 1: 100 mg D1 · 900 mg D2 · 1000 mg D8 · 1000 mg D15 | Ciclos 2–6: 1000 mg D1"
+  route="IV (infusão endovenosa)"
+  monitoring={[
+    "Reações infusionais — pré-medicar com corticosteroide, anti-histamínico e paracetamol; ter adrenalina disponível",
+    "Hepatite B — rastrear HBsAg e Anti-HBc antes de iniciar; profilaxia antiviral se necessário",
+    "Neutropenia — especialmente nadir após ciclo 1; monitorar hemograma D8 e D15 do ciclo 1",
+    "Infusão do D1 ciclo 1: iniciar com 25 mg/h; aumentar a cada 30 min se tolerado até 400 mg/h",
+    "Infusão do D2 ciclo 1 (900 mg): iniciar com 50 mg/h, aumentar até 400 mg/h",
+    "Ciclos 2–6: iniciar com 100 mg/h se tolera; aumentar até 400 mg/h",
+  ]}
+/>
+
+<DrugCard
+  name="Rituximabe"
+  className="Anti-CD20"
+  dose="375 mg/m² C1 · 500 mg/m² C2–6 (com venetoclax)"
+  route="IV (infusão endovenosa)"
+  monitoring={[
+    "Reações infusionais — pré-medicar; reduzir velocidade ou interromper se reação",
+    "Hepatite B — rastrear antes de iniciar; profilaxia se HBsAg+ ou Anti-HBc+",
+    "Neutropenia tardia — pode ocorrer semanas após infusão",
+    "Hipogamaglobulinemia — monitorar IgG; considerar IVIG em infecções recorrentes",
+  ]}
+/>
+
+---
+
+## Alquilante
+
+<DrugCard
+  name="Clorambucil"
+  className="Alquilante"
+  dose="0,5 mg/kg D1 e D15 de cada ciclo (com obinutuzumabe)"
+  route="VO"
+  monitoring={[
+    "Mielossupressão — hemograma antes de cada ciclo; reduzir dose se neutrófilos < 1×10⁹/L",
+    "Náuseas — pode ser tomado com alimento; antieméticos se necessário",
+    "Hepatotoxicidade — monitorar função hepática periodicamente",
+    "Risco de leucemia secundária a longo prazo — relevante em pacientes jovens",
+  ]}
+/>
+
+---
+
+## Referência
+
+Grupo Brasileiro de LLC — ABHH. *Hematol Transfus Cell Ther.* 2025;47(2):103822.
